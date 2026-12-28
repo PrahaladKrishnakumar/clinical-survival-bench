@@ -19,6 +19,7 @@ The study scripts were cleaned for this repository. Then they were run again, an
 | 7, uncertainty of the training (studies 2 to 4) | The full bootstrap, 400 repeats | The table agrees |
 | 7, wide intervals (`full_boot`) | Repeats 0 to 2 of 101, all models except TabICL trained again. All standard errors, from the published repeats | The repeats and the table agree |
 | 7, `measurement_checks` | All steps. The intervals of the small cohorts used only a few repeats | All estimates agree |
+| 7, trastuzumab (`her2`) | The 20 repeats with the original patients and 12 of the 250 bootstrap repeats, from new downloads of the GEO files | All scores agree |
 | 7, calibration and decision curves | The part with the 12 models and ten splits | All tables agree (rounding only) |
 
 Not checked again:

@@ -6,7 +6,7 @@ This repository contains **no patient-level data**. The scripts download the dat
 |---|---|---|
 | METABRIC, clinical factors, relapse and gene values | cBioPortal, study `brca_metabric` | cBioPortal [says](https://docs.cbioportal.org/user-guide/faq/) that its data is generally under the ODC Open Database License (ODbL). It asks for credit to cBioPortal and to the original studies |
 | Rotterdam, GBSG2 | R package `survival` (files `rotterdam`, `gbsg`), as CSV files from [Rdatasets](https://github.com/vincentarelbundock/Rdatasets) | The R package has the license LGPL (>= 2). We found no separate license statement for the two datasets |
-| GSE7390, GSE4922, GSE21653, GSE42568, GSE45255, GSE19615, GSE22219, GSE96058 (SCAN-B) | NCBI GEO | NCBI puts no restriction on the data, but the submitters can have rights. See the [NCBI notice](https://www.ncbi.nlm.nih.gov/home/about/policies/) |
+| GSE7390, GSE4922, GSE21653, GSE42568, GSE45255, GSE19615, GSE22219, GSE58984, GSE55348, GSE96058 (SCAN-B) | NCBI GEO | NCBI puts no restriction on the data, but the submitters can have rights. See the [NCBI notice](https://www.ncbi.nlm.nih.gov/home/about/policies/) |
 | Hallmark gene sets (`gene_lists/hallmark.json`) | MSigDB v2024.1 | [CC BY 4.0](https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp). Credit: MSigDB, Broad Institute, MIT and Regents of the University of California. Change: gene symbols were changed to Entrez numbers |
 | `gene_lists/o16.json` | The 16 cancer genes of the 21-gene recurrence score, as Entrez numbers | A list of names |
 | `gene_lists/want.json` | Made by `gene_lists/build_gene_lists.py` from the two lists above and the GPL96 annotation file of GEO | |

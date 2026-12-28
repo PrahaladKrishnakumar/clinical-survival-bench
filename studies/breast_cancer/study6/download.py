@@ -30,6 +30,8 @@ SERIES = {
     "GSE45255": ["matrix/GSE45255_series_matrix.txt.gz"],
     "GSE19615": ["matrix/GSE19615_series_matrix.txt.gz"],
     "GSE22219": ["matrix/GSE22219_series_matrix.txt.gz", "soft/GSE22219_family.soft.gz"],
+    "GSE58984": ["matrix/GSE58984_series_matrix.txt.gz"],  # study 7, her2.py
+    "GSE55348": ["matrix/GSE55348_series_matrix.txt.gz"],  # study 7, her2.py
     "GSE96058": [
         "matrix/GSE96058-GPL11154_series_matrix.txt.gz",
         "matrix/GSE96058-GPL18573_series_matrix.txt.gz",

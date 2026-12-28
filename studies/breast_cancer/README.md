@@ -54,6 +54,7 @@ python full_boot.py 0 101 fast && python full_boot.py 0 9 tabicl   # studies 2, 
 python summary_studies.py && python summary_new.py && python summary_full_boot.py && python holm.py   # the tables, in this order
 python final_checks.py           # not planned: checks made after all results were known
 python measurement_checks.py     # exploratory: do different measurements explain the gain?
+python her2.py 250               # exploratory: patients treated with trastuzumab
 # exploratory, also after all results were known: calibration and decision curves
 python clinical_value.py study3 && python clinical_value.py boot3 400
 python clinical_value.py scanb 250 && python clinical_value.py small 100
