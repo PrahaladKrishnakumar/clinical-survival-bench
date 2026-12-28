@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it. The reference of the paper will be added after its publication."
+title: "Clinical-Survival-Bench (CliSuB): benchmark of survival models across patient cohorts"
+type: software
+version: 0.2.1
+license: MIT
+repository-code: "https://github.com/PrahaladKrishnakumar/clinical-survival-bench"
+authors:
+  - family-names: Krishnakumar
+    given-names: Prahalad
+    orcid: "https://orcid.org/0009-0003-1769-5902"

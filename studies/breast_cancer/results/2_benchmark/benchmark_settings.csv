@@ -1,0 +1,145 @@
+model,train,h,settings,cv_logloss
+Ridge,Rotterdam+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 0.0}",0.546492375815356
+TabICL,Rotterdam+GBSG2,5,{},0.6053109748616338
+Forest,GBSG2,5,{'min_samples_leaf': 15},0.6147459272272843
+TabICL,Rotterdam+GBSG2,3,{},0.5463613553989344
+TabICL,METABRIC,3,{},0.45681474269622807
+NeuralNet,METABRIC,3,{'alpha': 30.0},0.45498151499547546
+L1,GBSG2,3,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}",0.5762452177331778
+TabICL,GBSG2,5,{},0.6138403748669974
+SVM,METABRIC+GBSG2,5,{'C': 0.3},0.5925918612914766
+Cox,Rotterdam,5,{},0.6018381877710623
+Forest,METABRIC+Rotterdam,5,{'min_samples_leaf': 50},0.5881444412797071
+ExtraTrees,METABRIC+GBSG2,5,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.5850101792327886
+LightGBM,Rotterdam+GBSG2,3,"{'num_leaves': 4, 'n_estimators': 150}",0.5504646557098902
+LightGBM,GBSG2,5,"{'num_leaves': 4, 'n_estimators': 60}",0.6260012118231154
+ElasticNet,METABRIC+Rotterdam,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}",0.5829101900722026
+CatBoost,METABRIC+GBSG2,3,"{'depth': 2, 'iterations': 100}",0.49279651475218056
+LightGBM,METABRIC+GBSG2,5,"{'num_leaves': 4, 'n_estimators': 150}",0.5803045472851761
+Cox,METABRIC+GBSG2,5,{},0.5783628475702715
+Forest,Rotterdam,3,{'min_samples_leaf': 15},0.5446273376551338
+LightGBM,METABRIC+Rotterdam,3,"{'num_leaves': 4, 'n_estimators': 150}",0.5120330513493111
+L1,METABRIC+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.4890318436076086
+Forest,METABRIC,3,{'min_samples_leaf': 15},0.46274363863284645
+CatBoost,METABRIC+Rotterdam,3,"{'depth': 4, 'iterations': 100}",0.5085530754254481
+CatBoost,Rotterdam+GBSG2,3,"{'depth': 4, 'iterations': 100}",0.5478280723399134
+XGBoost,METABRIC,3,"{'max_depth': 2, 'n_estimators': 60}",0.45899154424564903
+Ridge,METABRIC+Rotterdam,3,"{'C': np.float64(1.0), 'l1_ratio': 0.0}",0.5076414857179911
+XGBoost,METABRIC,5,"{'max_depth': 2, 'n_estimators': 150}",0.5595641758959523
+SVM,METABRIC,5,{'C': 0.3},0.5761255566525241
+Cox,METABRIC,5,{},0.5543052888875013
+ElasticNet,GBSG2,3,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}",0.5759512228459054
+L1,METABRIC+Rotterdam,3,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.5076585555531506
+CatBoost,GBSG2,3,"{'depth': 4, 'iterations': 100}",0.5826575362928593
+Ridge,METABRIC,3,"{'C': np.float64(0.1), 'l1_ratio': 0.0}",0.4523543127183793
+LightGBM,Rotterdam+GBSG2,5,"{'num_leaves': 4, 'n_estimators': 150}",0.6095275998983796
+Ridge,METABRIC+Rotterdam,5,"{'C': np.float64(0.1), 'l1_ratio': 0.0}",0.5827720959383492
+NeuralNet,METABRIC+Rotterdam,3,{'alpha': 30.0},0.507546186265505
+NeuralNet,METABRIC+GBSG2,3,{'alpha': 30.0},0.490109868015249
+Ridge,Rotterdam,3,"{'C': np.float64(10.0), 'l1_ratio': 0.0}",0.5405296073843088
+CatBoost,Rotterdam,3,"{'depth': 4, 'iterations': 100}",0.5406345271097153
+ExtraTrees,METABRIC,5,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.5640367992700733
+XGBoost,METABRIC+Rotterdam,3,"{'max_depth': 2, 'n_estimators': 150}",0.5105949096881885
+LightGBM,METABRIC+GBSG2,3,"{'num_leaves': 4, 'n_estimators': 150}",0.49734431687814284
+L1,Rotterdam,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}",0.6000679428169173
+SVM,METABRIC+Rotterdam,5,{'C': 0.03},0.5954460462075628
+Ridge,METABRIC+GBSG2,5,"{'C': np.float64(1.0), 'l1_ratio': 0.0}",0.5734832433619789
+TabICL,METABRIC+GBSG2,3,{},0.49162521222027195
+TabICL,METABRIC+GBSG2,5,{},0.5792744848203804
+Forest,Rotterdam+GBSG2,3,{'min_samples_leaf': 50},0.5518091433336912
+Cox,METABRIC+GBSG2,3,{},0.49101003245921554
+XGBoost,Rotterdam,5,"{'max_depth': 2, 'n_estimators': 150}",0.6042587907846481
+CatBoost,METABRIC+GBSG2,5,"{'depth': 2, 'iterations': 300}",0.5767385247683205
+CatBoost,METABRIC+Rotterdam,5,"{'depth': 4, 'iterations': 100}",0.5839729637450174
+TabICL,METABRIC,5,{},0.5600008721521449
+Ridge,Rotterdam+GBSG2,5,"{'C': np.float64(1.0), 'l1_ratio': 0.0}",0.6045210491325471
+SVM,METABRIC+GBSG2,3,{'C': 0.3},0.5156463462991681
+Ridge,METABRIC+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 0.0}",0.4889821575379939
+NeuralNet,METABRIC+GBSG2,5,{'alpha': 30.0},0.5756195336896497
+Ridge,METABRIC,5,"{'C': np.float64(0.1), 'l1_ratio': 0.0}",0.5537790655321158
+ExtraTrees,METABRIC+Rotterdam,5,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.5894602365702313
+CatBoost,METABRIC,3,"{'depth': 4, 'iterations': 100}",0.45765982664114035
+ElasticNet,Rotterdam,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}",0.5999437613834447
+L1,METABRIC+Rotterdam,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}",0.5829872743502623
+NeuralNet,Rotterdam,5,{'alpha': 30.0},0.6014167512526437
+L1,Rotterdam+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.5465105428767445
+XGBoost,METABRIC+GBSG2,5,"{'max_depth': 2, 'n_estimators': 150}",0.5784655336077404
+Cox,METABRIC+Rotterdam,3,{},0.5087679987019029
+L1,METABRIC+GBSG2,5,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.5735448837183877
+Ridge,GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 0.0}",0.5760280011947506
+SVM,Rotterdam+GBSG2,5,{'C': 0.03},0.6110497217135866
+CatBoost,Rotterdam,5,"{'depth': 2, 'iterations': 100}",0.6025088933865194
+SVM,Rotterdam,5,{'C': 0.3},0.6099026638497722
+Cox,METABRIC+Rotterdam,5,{},0.5849180670461165
+Ridge,Rotterdam,5,"{'C': np.float64(0.1), 'l1_ratio': 0.0}",0.5997792955453765
+L1,METABRIC,3,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}",0.45269154212135254
+NeuralNet,Rotterdam,3,{'alpha': 30.0},0.541269393182785
+XGBoost,GBSG2,3,"{'max_depth': 2, 'n_estimators': 60}",0.591243448327685
+XGBoost,METABRIC+GBSG2,3,"{'max_depth': 2, 'n_estimators': 150}",0.4957541597242772
+Forest,METABRIC,5,{'min_samples_leaf': 15},0.5615259858075982
+LightGBM,Rotterdam,5,"{'num_leaves': 12, 'n_estimators': 60}",0.6061693128270634
+TabICL,METABRIC+Rotterdam,3,{},0.5084890240121881
+ExtraTrees,METABRIC,3,"{'min_samples_leaf': 5, 'max_features': 2}",0.46037396140562903
+ElasticNet,GBSG2,5,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}",0.6112347447663374
+SVM,GBSG2,3,{'C': 0.3},0.5943446036171683
+Cox,GBSG2,3,{},0.5782426321699123
+Forest,GBSG2,3,{'min_samples_leaf': 15},0.5871296392827435
+L1,Rotterdam+GBSG2,5,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.6047046631190653
+Cox,Rotterdam,3,{},0.5421052563948858
+LightGBM,METABRIC,3,"{'num_leaves': 4, 'n_estimators': 60}",0.4604933522385366
+ExtraTrees,GBSG2,5,"{'min_samples_leaf': 20, 'max_features': 1.0}",0.6322126485331766
+Forest,METABRIC+Rotterdam,3,{'min_samples_leaf': 50},0.5125341379899596
+L1,METABRIC,5,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}",0.5539111796524963
+ExtraTrees,METABRIC+Rotterdam,3,"{'min_samples_leaf': 5, 'max_features': 2}",0.5120973074687344
+Ridge,GBSG2,5,"{'C': np.float64(1.0), 'l1_ratio': 0.0}",0.6113294625730458
+L1,Rotterdam,3,"{'C': np.float64(10.0), 'l1_ratio': 1.0}",0.5405387797726889
+NeuralNet,Rotterdam+GBSG2,5,{'alpha': 30.0},0.6044133662432054
+XGBoost,GBSG2,5,"{'max_depth': 2, 'n_estimators': 60}",0.620038165505028
+ExtraTrees,GBSG2,3,"{'min_samples_leaf': 20, 'max_features': 1.0}",0.5837371089299137
+CatBoost,GBSG2,5,"{'depth': 2, 'iterations': 100}",0.6128235792000448
+Forest,METABRIC+GBSG2,5,{'min_samples_leaf': 15},0.58356221129303
+Cox,Rotterdam+GBSG2,3,{},0.54771291667609
+NeuralNet,METABRIC+Rotterdam,5,{'alpha': 30.0},0.5829923446424211
+ExtraTrees,Rotterdam+GBSG2,5,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.6124732384095218
+CatBoost,Rotterdam+GBSG2,5,"{'depth': 2, 'iterations': 300}",0.6060533641947168
+Cox,Rotterdam+GBSG2,5,{},0.6049225401840675
+Cox,GBSG2,5,{},0.6125140213362107
+NeuralNet,Rotterdam+GBSG2,3,{'alpha': 30.0},0.5466498662264678
+ElasticNet,METABRIC,3,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}",0.4525526523257467
+Cox,METABRIC,3,{},0.4526669222633204
+ExtraTrees,Rotterdam+GBSG2,3,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.5519363154813132
+ExtraTrees,METABRIC+GBSG2,3,"{'min_samples_leaf': 5, 'max_features': 2}",0.49705252010755263
+ElasticNet,Rotterdam,3,"{'C': np.float64(10.0), 'l1_ratio': 0.25}",0.540531765595725
+ElasticNet,METABRIC+GBSG2,5,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}",0.5735185136099337
+Forest,Rotterdam,5,{'min_samples_leaf': 15},0.6034508828792722
+XGBoost,Rotterdam+GBSG2,5,"{'max_depth': 2, 'n_estimators': 150}",0.6067269859427185
+TabICL,GBSG2,3,{},0.5828897791749204
+LightGBM,Rotterdam,3,"{'num_leaves': 4, 'n_estimators': 150}",0.5423021259058406
+XGBoost,METABRIC+Rotterdam,5,"{'max_depth': 2, 'n_estimators': 150}",0.5841177434135814
+SVM,METABRIC+Rotterdam,3,{'C': 0.3},0.5245616539453682
+ElasticNet,Rotterdam+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 0.25}",0.546496780004268
+NeuralNet,GBSG2,5,{'alpha': 30.0},0.6220361429202749
+LightGBM,GBSG2,3,"{'num_leaves': 4, 'n_estimators': 60}",0.5939168350419128
+ExtraTrees,Rotterdam,3,"{'min_samples_leaf': 20, 'max_features': 1.0}",0.5455440468259284
+SVM,Rotterdam,3,{'C': 0.3},0.5517694854711177
+CatBoost,METABRIC,5,"{'depth': 2, 'iterations': 100}",0.5582964426131277
+ExtraTrees,Rotterdam,5,"{'min_samples_leaf': 50, 'max_features': 1.0}",0.6058610594937787
+TabICL,METABRIC+Rotterdam,5,{},0.5839044650643287
+ElasticNet,Rotterdam+GBSG2,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}",0.6045790987208595
+Forest,Rotterdam+GBSG2,5,{'min_samples_leaf': 15},0.6102269700674327
+NeuralNet,GBSG2,3,{'alpha': 30.0},0.5829521410749722
+ElasticNet,METABRIC+Rotterdam,3,"{'C': np.float64(10.0), 'l1_ratio': 0.25}",0.5076516629242586
+LightGBM,METABRIC+Rotterdam,5,"{'num_leaves': 4, 'n_estimators': 150}",0.5853449394334632
+SVM,METABRIC,3,{'C': 3.0},0.479921653956375
+SVM,Rotterdam+GBSG2,3,{'C': 0.3},0.5600818765791139
+NeuralNet,METABRIC,5,{'alpha': 30.0},0.5578095893057429
+XGBoost,Rotterdam+GBSG2,3,"{'max_depth': 2, 'n_estimators': 150}",0.5498599984189464
+TabICL,Rotterdam,3,{},0.5402161670582644
+ElasticNet,METABRIC,5,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}",0.5538878087547665
+SVM,GBSG2,5,{'C': 0.3},0.630531197345744
+LightGBM,METABRIC,5,"{'num_leaves': 4, 'n_estimators': 60}",0.5623599648823414
+TabICL,Rotterdam,5,{},0.6025582233402313
+ElasticNet,METABRIC+GBSG2,3,"{'C': np.float64(10.0), 'l1_ratio': 0.25}",0.4889936656702424
+Forest,METABRIC+GBSG2,3,{'min_samples_leaf': 50},0.497094426584097
+XGBoost,Rotterdam,3,"{'max_depth': 2, 'n_estimators': 150}",0.5422631607308386
+L1,GBSG2,5,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}",0.6120042239247054

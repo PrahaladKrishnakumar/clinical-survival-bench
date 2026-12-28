@@ -1,0 +1,53 @@
+option,comparison,score,where,models,diff,lo95,hi95,lo99,hi99
+4,main: mean of dataset models - 6 factors,C-index,Rotterdam,12,0.00438,-0.00129,0.01011,-0.00290,0.01166
+4,main: mean of dataset models - 6 factors,C-index,GBSG2,12,0.01258,0.00068,0.02484,-0.00268,0.02878
+4,main: mean of dataset models - 6 factors,C-index,METABRIC,12,0.02227,0.01076,0.03350,0.00745,0.03733
+4,main: mean of dataset models - 6 factors,C-index,Mean of 3,12,0.01308,0.00749,0.01895,0.00591,0.02051
+4,main: mean of dataset models - 6 factors,Brier,Rotterdam,12,0.00117,-0.00080,0.00310,-0.00136,0.00370
+4,main: mean of dataset models - 6 factors,Brier,GBSG2,12,-0.00108,-0.00542,0.00315,-0.00669,0.00456
+4,main: mean of dataset models - 6 factors,Brier,METABRIC,12,-0.00221,-0.00426,-0.00021,-0.00480,0.00038
+4,main: mean of dataset models - 6 factors,Brier,Mean of 3,12,-0.00071,-0.00241,0.00099,-0.00290,0.00151
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, L1",1,0.00994,0.00401,0.01579,0.00232,0.01746
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, ElasticNet",1,0.01120,0.00535,0.01706,0.00348,0.01886
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, Ridge",1,0.01170,0.00573,0.01766,0.00429,0.01901
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, ExtraTrees",1,0.01558,0.00851,0.02311,0.00626,0.02488
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, XGBoost",1,0.01425,0.00753,0.02130,0.00573,0.02295
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, CatBoost",1,0.01133,0.00460,0.01772,0.00305,0.02023
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, LightGBM",1,0.01538,0.00839,0.02249,0.00622,0.02408
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, SVM",1,0.01789,0.00549,0.03018,0.00166,0.03395
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, NeuralNet",1,0.01065,0.00486,0.01637,0.00325,0.01790
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, TabICL",1,0.01144,0.00527,0.01794,0.00336,0.01972
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, Cox",1,0.01301,0.00677,0.01958,0.00531,0.02169
+4,main: mean of dataset models - 6 factors,C-index,"Mean of 3, Forest",1,0.01454,0.00712,0.02199,0.00485,0.02479
+4,"own data only, all factors - 6 factors",C-index,Rotterdam,12,0.00574,0.00125,0.01049,-0.00006,0.01219
+4,"own data only, all factors - 6 factors",C-index,GBSG2,12,0.00258,-0.01453,0.02051,-0.02037,0.02561
+4,"own data only, all factors - 6 factors",C-index,METABRIC,12,0.02327,0.00636,0.04059,0.00025,0.04685
+4,"own data only, all factors - 6 factors",C-index,Mean of 3,12,0.01053,0.00222,0.01901,0.00007,0.02100
+4,"own data only, all factors - 6 factors",Brier,Rotterdam,12,-0.00081,-0.00227,0.00064,-0.00283,0.00104
+4,"own data only, all factors - 6 factors",Brier,GBSG2,12,-0.00078,-0.00732,0.00563,-0.00953,0.00782
+4,"own data only, all factors - 6 factors",Brier,METABRIC,12,-0.00260,-0.00599,0.00075,-0.00699,0.00191
+4,"own data only, all factors - 6 factors",Brier,Mean of 3,12,-0.00140,-0.00391,0.00113,-0.00482,0.00195
+4,mean of dataset models - own data only,C-index,Rotterdam,12,-0.00135,-0.00504,0.00226,-0.00636,0.00326
+4,mean of dataset models - own data only,C-index,GBSG2,12,0.01000,0.00205,0.01837,-0.00099,0.02089
+4,mean of dataset models - own data only,C-index,METABRIC,12,-0.00100,-0.01126,0.00957,-0.01464,0.01313
+4,mean of dataset models - own data only,C-index,Mean of 3,12,0.00255,-0.00194,0.00719,-0.00377,0.00890
+4,mean of dataset models - own data only,Brier,Rotterdam,12,0.00198,0.00038,0.00361,-0.00014,0.00421
+4,mean of dataset models - own data only,Brier,GBSG2,12,-0.00030,-0.00502,0.00433,-0.00655,0.00558
+4,mean of dataset models - own data only,Brier,METABRIC,12,0.00039,-0.00194,0.00256,-0.00263,0.00344
+4,mean of dataset models - own data only,Brier,Mean of 3,12,0.00069,-0.00114,0.00250,-0.00178,0.00291
+4,own model weight 1/2 - 6 factors,C-index,Rotterdam,12,0.00598,0.00081,0.01120,-0.00031,0.01286
+4,own model weight 1/2 - 6 factors,C-index,GBSG2,12,0.01136,-0.00172,0.02477,-0.00589,0.02984
+4,own model weight 1/2 - 6 factors,C-index,METABRIC,12,0.02654,0.01405,0.03888,0.00987,0.04326
+4,own model weight 1/2 - 6 factors,C-index,Mean of 3,12,0.01463,0.00846,0.02113,0.00660,0.02261
+4,own model weight 1/2 - 6 factors,Brier,Rotterdam,12,0.00003,-0.00167,0.00170,-0.00216,0.00215
+4,own model weight 1/2 - 6 factors,Brier,GBSG2,12,-0.00200,-0.00650,0.00253,-0.00806,0.00412
+4,own model weight 1/2 - 6 factors,Brier,METABRIC,12,-0.00336,-0.00558,-0.00117,-0.00616,-0.00052
+4,own model weight 1/2 - 6 factors,Brier,Mean of 3,12,-0.00178,-0.00355,-0.00000,-0.00416,0.00049
+4,own model weight 1/2 - own data only,C-index,Rotterdam,12,0.00024,-0.00242,0.00287,-0.00337,0.00367
+4,own model weight 1/2 - own data only,C-index,GBSG2,12,0.00879,0.00286,0.01479,0.00067,0.01662
+4,own model weight 1/2 - own data only,C-index,METABRIC,12,0.00327,-0.00474,0.01118,-0.00707,0.01413
+4,own model weight 1/2 - own data only,C-index,Mean of 3,12,0.00410,0.00073,0.00759,-0.00049,0.00856
+4,own model weight 1/2 - own data only,Brier,Rotterdam,12,0.00084,-0.00036,0.00206,-0.00076,0.00250
+4,own model weight 1/2 - own data only,Brier,GBSG2,12,-0.00122,-0.00475,0.00220,-0.00594,0.00319
+4,own model weight 1/2 - own data only,Brier,METABRIC,12,-0.00076,-0.00253,0.00088,-0.00311,0.00144
+4,own model weight 1/2 - own data only,Brier,Mean of 3,12,-0.00038,-0.00177,0.00098,-0.00224,0.00132

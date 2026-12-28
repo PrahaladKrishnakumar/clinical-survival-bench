@@ -1,0 +1,481 @@
+model,split,train,n_train,settings
+TabICL,0,all,4376,{}
+TabICL,0,Rotterdam,2385,{}
+TabICL,0,GBSG2,549,{}
+TabICL,0,METABRIC,1442,{}
+ExtraTrees,0,all,4376,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,0,Rotterdam,2385,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,0,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,0,METABRIC,1442,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,0,all,4376,{'min_samples_leaf': 15}
+Forest,0,Rotterdam,2385,{'min_samples_leaf': 15}
+Forest,0,GBSG2,549,{'min_samples_leaf': 15}
+Forest,0,METABRIC,1442,{'min_samples_leaf': 50}
+SVM,0,all,4376,{'C': 0.3}
+SVM,0,Rotterdam,2385,{'C': 0.3}
+SVM,0,GBSG2,549,{'C': 0.3}
+SVM,0,METABRIC,1442,{'C': 3.0}
+NeuralNet,0,all,4376,{'alpha': 30.0}
+NeuralNet,0,Rotterdam,2385,{'alpha': 30.0}
+NeuralNet,0,GBSG2,549,{'alpha': 30.0}
+NeuralNet,0,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,0,all,4376,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.5}"
+ElasticNet,0,Rotterdam,2385,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.75}"
+ElasticNet,0,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.75}"
+ElasticNet,0,METABRIC,1442,"{'C': np.float64(0.039810717055349734), 'l1_ratio': 0.25}"
+XGBoost,0,all,4376,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,0,Rotterdam,2385,"{'max_depth': 4, 'n_estimators': 60}"
+XGBoost,0,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,0,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,0,all,4376,"{'depth': 2, 'iterations': 300}"
+CatBoost,0,Rotterdam,2385,"{'depth': 4, 'iterations': 100}"
+CatBoost,0,GBSG2,549,"{'depth': 2, 'iterations': 100}"
+CatBoost,0,METABRIC,1442,"{'depth': 4, 'iterations': 100}"
+LightGBM,0,all,4376,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,0,Rotterdam,2385,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,0,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,0,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,0,all,4376,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+L1,0,Rotterdam,2385,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+L1,0,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,0,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,0,all,4376,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,0,Rotterdam,2385,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,0,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,0,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,0,all,4376,{}
+Cox,0,Rotterdam,2385,{}
+Cox,0,GBSG2,549,{}
+Cox,0,METABRIC,1442,{}
+TabICL,1,all,4377,{}
+TabICL,1,Rotterdam,2385,{}
+TabICL,1,GBSG2,549,{}
+TabICL,1,METABRIC,1443,{}
+ExtraTrees,1,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,1,Rotterdam,2385,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,1,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,1,METABRIC,1443,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,1,all,4377,{'min_samples_leaf': 50}
+Forest,1,Rotterdam,2385,{'min_samples_leaf': 50}
+Forest,1,GBSG2,549,{'min_samples_leaf': 15}
+Forest,1,METABRIC,1443,{'min_samples_leaf': 50}
+SVM,1,all,4377,{'C': 0.3}
+SVM,1,Rotterdam,2385,{'C': 0.3}
+SVM,1,GBSG2,549,{'C': 0.3}
+SVM,1,METABRIC,1443,{'C': 3.0}
+NeuralNet,1,all,4377,{'alpha': 30.0}
+NeuralNet,1,Rotterdam,2385,{'alpha': 30.0}
+NeuralNet,1,GBSG2,549,{'alpha': 30.0}
+NeuralNet,1,METABRIC,1443,{'alpha': 30.0}
+ElasticNet,1,all,4377,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,1,Rotterdam,2385,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+ElasticNet,1,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,1,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.75}"
+XGBoost,1,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,1,Rotterdam,2385,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,1,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,1,METABRIC,1443,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,1,all,4377,"{'depth': 4, 'iterations': 100}"
+CatBoost,1,Rotterdam,2385,"{'depth': 4, 'iterations': 100}"
+CatBoost,1,GBSG2,549,"{'depth': 2, 'iterations': 100}"
+CatBoost,1,METABRIC,1443,"{'depth': 2, 'iterations': 100}"
+LightGBM,1,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,1,Rotterdam,2385,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,1,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,1,METABRIC,1443,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,1,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,1,Rotterdam,2385,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+L1,1,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,1,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,1,all,4377,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,1,Rotterdam,2385,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,1,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,1,METABRIC,1443,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,1,all,4377,{}
+Cox,1,Rotterdam,2385,{}
+Cox,1,GBSG2,549,{}
+Cox,1,METABRIC,1443,{}
+TabICL,2,all,4377,{}
+TabICL,2,Rotterdam,2386,{}
+TabICL,2,GBSG2,548,{}
+TabICL,2,METABRIC,1443,{}
+ExtraTrees,2,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,2,Rotterdam,2386,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,2,GBSG2,548,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,2,METABRIC,1443,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,2,all,4377,{'min_samples_leaf': 50}
+Forest,2,Rotterdam,2386,{'min_samples_leaf': 50}
+Forest,2,GBSG2,548,{'min_samples_leaf': 15}
+Forest,2,METABRIC,1443,{'min_samples_leaf': 15}
+SVM,2,all,4377,{'C': 0.3}
+SVM,2,Rotterdam,2386,{'C': 0.3}
+SVM,2,GBSG2,548,{'C': 0.3}
+SVM,2,METABRIC,1443,{'C': 3.0}
+NeuralNet,2,all,4377,{'alpha': 30.0}
+NeuralNet,2,Rotterdam,2386,{'alpha': 30.0}
+NeuralNet,2,GBSG2,548,{'alpha': 30.0}
+NeuralNet,2,METABRIC,1443,{'alpha': 30.0}
+ElasticNet,2,all,4377,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,2,Rotterdam,2386,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+ElasticNet,2,GBSG2,548,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,2,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.75}"
+XGBoost,2,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,2,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,2,GBSG2,548,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,2,METABRIC,1443,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,2,all,4377,"{'depth': 2, 'iterations': 300}"
+CatBoost,2,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,2,GBSG2,548,"{'depth': 2, 'iterations': 300}"
+CatBoost,2,METABRIC,1443,"{'depth': 2, 'iterations': 100}"
+LightGBM,2,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,2,Rotterdam,2386,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,2,GBSG2,548,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,2,METABRIC,1443,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,2,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,2,Rotterdam,2386,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+L1,2,GBSG2,548,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,2,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,2,all,4377,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,2,Rotterdam,2386,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,2,GBSG2,548,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,2,METABRIC,1443,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,2,all,4377,{}
+Cox,2,Rotterdam,2386,{}
+Cox,2,GBSG2,548,{}
+Cox,2,METABRIC,1443,{}
+TabICL,3,all,4377,{}
+TabICL,3,Rotterdam,2386,{}
+TabICL,3,GBSG2,549,{}
+TabICL,3,METABRIC,1442,{}
+ExtraTrees,3,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,3,Rotterdam,2386,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,3,GBSG2,549,"{'min_samples_leaf': 5, 'max_features': 2}"
+ExtraTrees,3,METABRIC,1442,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,3,all,4377,{'min_samples_leaf': 50}
+Forest,3,Rotterdam,2386,{'min_samples_leaf': 15}
+Forest,3,GBSG2,549,{'min_samples_leaf': 15}
+Forest,3,METABRIC,1442,{'min_samples_leaf': 50}
+SVM,3,all,4377,{'C': 0.3}
+SVM,3,Rotterdam,2386,{'C': 0.3}
+SVM,3,GBSG2,549,{'C': 0.3}
+SVM,3,METABRIC,1442,{'C': 0.03}
+NeuralNet,3,all,4377,{'alpha': 30.0}
+NeuralNet,3,Rotterdam,2386,{'alpha': 30.0}
+NeuralNet,3,GBSG2,549,{'alpha': 30.0}
+NeuralNet,3,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,3,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,3,Rotterdam,2386,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.75}"
+ElasticNet,3,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,3,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+XGBoost,3,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,3,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,3,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,3,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,3,all,4377,"{'depth': 2, 'iterations': 300}"
+CatBoost,3,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,3,GBSG2,549,"{'depth': 4, 'iterations': 100}"
+CatBoost,3,METABRIC,1442,"{'depth': 4, 'iterations': 100}"
+LightGBM,3,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,3,Rotterdam,2386,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,3,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,3,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,3,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,3,Rotterdam,2386,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+L1,3,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,3,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,3,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,3,Rotterdam,2386,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,3,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,3,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,3,all,4377,{}
+Cox,3,Rotterdam,2386,{}
+Cox,3,GBSG2,549,{}
+Cox,3,METABRIC,1442,{}
+TabICL,4,all,4377,{}
+TabICL,4,Rotterdam,2386,{}
+TabICL,4,GBSG2,549,{}
+TabICL,4,METABRIC,1442,{}
+ExtraTrees,4,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,4,Rotterdam,2386,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,4,GBSG2,549,"{'min_samples_leaf': 5, 'max_features': 2}"
+ExtraTrees,4,METABRIC,1442,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,4,all,4377,{'min_samples_leaf': 50}
+Forest,4,Rotterdam,2386,{'min_samples_leaf': 15}
+Forest,4,GBSG2,549,{'min_samples_leaf': 15}
+Forest,4,METABRIC,1442,{'min_samples_leaf': 50}
+SVM,4,all,4377,{'C': 0.3}
+SVM,4,Rotterdam,2386,{'C': 3.0}
+SVM,4,GBSG2,549,{'C': 0.3}
+SVM,4,METABRIC,1442,{'C': 3.0}
+NeuralNet,4,all,4377,{'alpha': 30.0}
+NeuralNet,4,Rotterdam,2386,{'alpha': 30.0}
+NeuralNet,4,GBSG2,549,{'alpha': 30.0}
+NeuralNet,4,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,4,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,4,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,4,GBSG2,549,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,4,METABRIC,1442,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.75}"
+XGBoost,4,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,4,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,4,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,4,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,4,all,4377,"{'depth': 4, 'iterations': 100}"
+CatBoost,4,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,4,GBSG2,549,"{'depth': 4, 'iterations': 100}"
+CatBoost,4,METABRIC,1442,"{'depth': 4, 'iterations': 100}"
+LightGBM,4,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,4,Rotterdam,2386,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,4,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,4,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,4,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,4,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,4,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,4,METABRIC,1442,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+Ridge,4,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,4,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,4,GBSG2,549,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,4,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,4,all,4377,{}
+Cox,4,Rotterdam,2386,{}
+Cox,4,GBSG2,549,{}
+Cox,4,METABRIC,1442,{}
+TabICL,5,all,4376,{}
+TabICL,5,Rotterdam,2385,{}
+TabICL,5,GBSG2,549,{}
+TabICL,5,METABRIC,1442,{}
+ExtraTrees,5,all,4376,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,5,Rotterdam,2385,"{'min_samples_leaf': 20, 'max_features': 2}"
+ExtraTrees,5,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,5,METABRIC,1442,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,5,all,4376,{'min_samples_leaf': 50}
+Forest,5,Rotterdam,2385,{'min_samples_leaf': 50}
+Forest,5,GBSG2,549,{'min_samples_leaf': 15}
+Forest,5,METABRIC,1442,{'min_samples_leaf': 15}
+SVM,5,all,4376,{'C': 0.3}
+SVM,5,Rotterdam,2385,{'C': 0.3}
+SVM,5,GBSG2,549,{'C': 0.3}
+SVM,5,METABRIC,1442,{'C': 0.3}
+NeuralNet,5,all,4376,{'alpha': 30.0}
+NeuralNet,5,Rotterdam,2385,{'alpha': 30.0}
+NeuralNet,5,GBSG2,549,{'alpha': 30.0}
+NeuralNet,5,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,5,all,4376,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,5,Rotterdam,2385,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+ElasticNet,5,GBSG2,549,"{'C': np.float64(0.039810717055349734), 'l1_ratio': 0.25}"
+ElasticNet,5,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+XGBoost,5,all,4376,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,5,Rotterdam,2385,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,5,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,5,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,5,all,4376,"{'depth': 2, 'iterations': 300}"
+CatBoost,5,Rotterdam,2385,"{'depth': 2, 'iterations': 100}"
+CatBoost,5,GBSG2,549,"{'depth': 2, 'iterations': 100}"
+CatBoost,5,METABRIC,1442,"{'depth': 2, 'iterations': 100}"
+LightGBM,5,all,4376,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,5,Rotterdam,2385,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,5,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,5,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,5,all,4376,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,5,Rotterdam,2385,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+L1,5,GBSG2,549,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+L1,5,METABRIC,1442,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+Ridge,5,all,4376,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,5,Rotterdam,2385,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,5,GBSG2,549,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Ridge,5,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,5,all,4376,{}
+Cox,5,Rotterdam,2385,{}
+Cox,5,GBSG2,549,{}
+Cox,5,METABRIC,1442,{}
+TabICL,6,all,4377,{}
+TabICL,6,Rotterdam,2385,{}
+TabICL,6,GBSG2,549,{}
+TabICL,6,METABRIC,1443,{}
+ExtraTrees,6,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,6,Rotterdam,2385,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,6,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,6,METABRIC,1443,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,6,all,4377,{'min_samples_leaf': 50}
+Forest,6,Rotterdam,2385,{'min_samples_leaf': 50}
+Forest,6,GBSG2,549,{'min_samples_leaf': 15}
+Forest,6,METABRIC,1443,{'min_samples_leaf': 15}
+SVM,6,all,4377,{'C': 0.3}
+SVM,6,Rotterdam,2385,{'C': 0.3}
+SVM,6,GBSG2,549,{'C': 0.3}
+SVM,6,METABRIC,1443,{'C': 0.03}
+NeuralNet,6,all,4377,{'alpha': 30.0}
+NeuralNet,6,Rotterdam,2385,{'alpha': 30.0}
+NeuralNet,6,GBSG2,549,{'alpha': 3.0}
+NeuralNet,6,METABRIC,1443,{'alpha': 30.0}
+ElasticNet,6,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,6,Rotterdam,2385,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,6,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,6,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.5}"
+XGBoost,6,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,6,Rotterdam,2385,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,6,GBSG2,549,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,6,METABRIC,1443,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,6,all,4377,"{'depth': 2, 'iterations': 300}"
+CatBoost,6,Rotterdam,2385,"{'depth': 4, 'iterations': 100}"
+CatBoost,6,GBSG2,549,"{'depth': 2, 'iterations': 300}"
+CatBoost,6,METABRIC,1443,"{'depth': 2, 'iterations': 100}"
+LightGBM,6,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,6,Rotterdam,2385,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,6,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,6,METABRIC,1443,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,6,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,6,Rotterdam,2385,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,6,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,6,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,6,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,6,Rotterdam,2385,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,6,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,6,METABRIC,1443,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,6,all,4377,{}
+Cox,6,Rotterdam,2385,{}
+Cox,6,GBSG2,549,{}
+Cox,6,METABRIC,1443,{}
+TabICL,7,all,4377,{}
+TabICL,7,Rotterdam,2386,{}
+TabICL,7,GBSG2,548,{}
+TabICL,7,METABRIC,1443,{}
+ExtraTrees,7,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,7,Rotterdam,2386,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,7,GBSG2,548,"{'min_samples_leaf': 5, 'max_features': 2}"
+ExtraTrees,7,METABRIC,1443,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,7,all,4377,{'min_samples_leaf': 50}
+Forest,7,Rotterdam,2386,{'min_samples_leaf': 50}
+Forest,7,GBSG2,548,{'min_samples_leaf': 15}
+Forest,7,METABRIC,1443,{'min_samples_leaf': 15}
+SVM,7,all,4377,{'C': 0.3}
+SVM,7,Rotterdam,2386,{'C': 0.3}
+SVM,7,GBSG2,548,{'C': 0.3}
+SVM,7,METABRIC,1443,{'C': 0.3}
+NeuralNet,7,all,4377,{'alpha': 30.0}
+NeuralNet,7,Rotterdam,2386,{'alpha': 30.0}
+NeuralNet,7,GBSG2,548,{'alpha': 30.0}
+NeuralNet,7,METABRIC,1443,{'alpha': 30.0}
+ElasticNet,7,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,7,Rotterdam,2386,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,7,GBSG2,548,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,7,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.75}"
+XGBoost,7,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,7,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,7,GBSG2,548,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,7,METABRIC,1443,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,7,all,4377,"{'depth': 2, 'iterations': 300}"
+CatBoost,7,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,7,GBSG2,548,"{'depth': 2, 'iterations': 100}"
+CatBoost,7,METABRIC,1443,"{'depth': 4, 'iterations': 100}"
+LightGBM,7,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,7,Rotterdam,2386,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,7,GBSG2,548,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,7,METABRIC,1443,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,7,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,7,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,7,GBSG2,548,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,7,METABRIC,1443,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,7,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,7,Rotterdam,2386,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,7,GBSG2,548,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,7,METABRIC,1443,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,7,all,4377,{}
+Cox,7,Rotterdam,2386,{}
+Cox,7,GBSG2,548,{}
+Cox,7,METABRIC,1443,{}
+TabICL,8,all,4377,{}
+TabICL,8,Rotterdam,2386,{}
+TabICL,8,GBSG2,549,{}
+TabICL,8,METABRIC,1442,{}
+ExtraTrees,8,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,8,Rotterdam,2386,"{'min_samples_leaf': 5, 'max_features': 2}"
+ExtraTrees,8,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,8,METABRIC,1442,"{'min_samples_leaf': 20, 'max_features': 2}"
+Forest,8,all,4377,{'min_samples_leaf': 50}
+Forest,8,Rotterdam,2386,{'min_samples_leaf': 15}
+Forest,8,GBSG2,549,{'min_samples_leaf': 15}
+Forest,8,METABRIC,1442,{'min_samples_leaf': 50}
+SVM,8,all,4377,{'C': 0.3}
+SVM,8,Rotterdam,2386,{'C': 0.3}
+SVM,8,GBSG2,549,{'C': 0.3}
+SVM,8,METABRIC,1442,{'C': 3.0}
+NeuralNet,8,all,4377,{'alpha': 30.0}
+NeuralNet,8,Rotterdam,2386,{'alpha': 3.0}
+NeuralNet,8,GBSG2,549,{'alpha': 30.0}
+NeuralNet,8,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,8,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,8,Rotterdam,2386,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,8,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.75}"
+ElasticNet,8,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.75}"
+XGBoost,8,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,8,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,8,GBSG2,549,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,8,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,8,all,4377,"{'depth': 2, 'iterations': 300}"
+CatBoost,8,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,8,GBSG2,549,"{'depth': 4, 'iterations': 100}"
+CatBoost,8,METABRIC,1442,"{'depth': 2, 'iterations': 100}"
+LightGBM,8,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,8,Rotterdam,2386,"{'num_leaves': 12, 'n_estimators': 60}"
+LightGBM,8,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,8,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,8,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,8,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,8,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,8,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 1.0}"
+Ridge,8,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,8,Rotterdam,2386,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,8,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,8,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,8,all,4377,{}
+Cox,8,Rotterdam,2386,{}
+Cox,8,GBSG2,549,{}
+Cox,8,METABRIC,1442,{}
+TabICL,9,all,4377,{}
+TabICL,9,Rotterdam,2386,{}
+TabICL,9,GBSG2,549,{}
+TabICL,9,METABRIC,1442,{}
+ExtraTrees,9,all,4377,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,9,Rotterdam,2386,"{'min_samples_leaf': 50, 'max_features': 1.0}"
+ExtraTrees,9,GBSG2,549,"{'min_samples_leaf': 20, 'max_features': 1.0}"
+ExtraTrees,9,METABRIC,1442,"{'min_samples_leaf': 5, 'max_features': 2}"
+Forest,9,all,4377,{'min_samples_leaf': 50}
+Forest,9,Rotterdam,2386,{'min_samples_leaf': 50}
+Forest,9,GBSG2,549,{'min_samples_leaf': 15}
+Forest,9,METABRIC,1442,{'min_samples_leaf': 50}
+SVM,9,all,4377,{'C': 0.3}
+SVM,9,Rotterdam,2386,{'C': 0.3}
+SVM,9,GBSG2,549,{'C': 0.3}
+SVM,9,METABRIC,1442,{'C': 0.03}
+NeuralNet,9,all,4377,{'alpha': 30.0}
+NeuralNet,9,Rotterdam,2386,{'alpha': 30.0}
+NeuralNet,9,GBSG2,549,{'alpha': 30.0}
+NeuralNet,9,METABRIC,1442,{'alpha': 30.0}
+ElasticNet,9,all,4377,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,9,Rotterdam,2386,"{'C': np.float64(1.584893192461114), 'l1_ratio': 0.25}"
+ElasticNet,9,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.25}"
+ElasticNet,9,METABRIC,1442,"{'C': np.float64(0.25118864315095824), 'l1_ratio': 0.25}"
+XGBoost,9,all,4377,"{'max_depth': 2, 'n_estimators': 150}"
+XGBoost,9,Rotterdam,2386,"{'max_depth': 2, 'n_estimators': 60}"
+XGBoost,9,GBSG2,549,"{'max_depth': 4, 'n_estimators': 60}"
+XGBoost,9,METABRIC,1442,"{'max_depth': 2, 'n_estimators': 60}"
+CatBoost,9,all,4377,"{'depth': 4, 'iterations': 100}"
+CatBoost,9,Rotterdam,2386,"{'depth': 4, 'iterations': 100}"
+CatBoost,9,GBSG2,549,"{'depth': 2, 'iterations': 100}"
+CatBoost,9,METABRIC,1442,"{'depth': 4, 'iterations': 100}"
+LightGBM,9,all,4377,"{'num_leaves': 4, 'n_estimators': 150}"
+LightGBM,9,Rotterdam,2386,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,9,GBSG2,549,"{'num_leaves': 4, 'n_estimators': 60}"
+LightGBM,9,METABRIC,1442,"{'num_leaves': 4, 'n_estimators': 60}"
+L1,9,all,4377,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,9,Rotterdam,2386,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,9,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 1.0}"
+L1,9,METABRIC,1442,"{'C': np.float64(1.584893192461114), 'l1_ratio': 1.0}"
+Ridge,9,all,4377,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,9,Rotterdam,2386,"{'C': np.float64(1.0), 'l1_ratio': 0.0}"
+Ridge,9,GBSG2,549,"{'C': np.float64(10.0), 'l1_ratio': 0.0}"
+Ridge,9,METABRIC,1442,"{'C': np.float64(0.1), 'l1_ratio': 0.0}"
+Cox,9,all,4377,{}
+Cox,9,Rotterdam,2386,{}
+Cox,9,GBSG2,549,{}
+Cox,9,METABRIC,1442,{}

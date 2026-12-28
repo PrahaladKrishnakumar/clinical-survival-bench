@@ -1,0 +1,21 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+dist/
+build/
+studies/breast_cancer/output/
+# Patient-level data must never be committed
+combined_breast_3_datasets.csv
+metabric_*.json
+metabric_*.csv
+!studies/breast_cancer/results/1_transfer/metabric_selection.csv
+rotterdam.csv
+gbsg.csv
+*.pkl
+*.npz
+predictions.csv.gz
+# The detailed study plans are not public
+studies/**/plan.md

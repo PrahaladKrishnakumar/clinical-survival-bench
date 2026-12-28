@@ -1,0 +1,23 @@
+check,what,diff,lo,hi,p,p_holm
+"small cohorts, one removed",GSE7390,0.058029,0.001300,0.114758,,
+"small cohorts, one removed",GSE4922,0.063150,0.000326,0.125974,,
+"small cohorts, one removed",GSE21653,0.056230,-0.002837,0.115296,,
+"small cohorts, one removed",GSE42568,0.063506,0.001987,0.125025,,
+"small cohorts, one removed",GSE45255,0.054938,-0.000125,0.110001,,
+"small cohorts, one removed",GSE19615,0.051576,0.001031,0.102120,,
+"small cohorts, one removed",GSE22219,0.058559,0.002018,0.115100,,
+three cohorts as three observations,mean of 12,0.045748,0.018222,0.073274,,
+three cohorts as three observations,Cox,0.052281,0.016851,0.087711,,
+one Holm correction,"Study 3, 100 own patients",,,,0.000092,0.001193
+one Holm correction,"Study 5, option 2",,,,0.005609,0.067312
+one Holm correction,genes,,,,0.009233,0.101563
+one Holm correction,"Study 5, option 4",,,,0.010309,0.103088
+one Holm correction,Study 2,,,,0.013489,0.121399
+one Holm correction,"Study 5, option 5 (genes)",,,,0.016307,0.130456
+one Holm correction,"Study 5, option 3",,,,0.027499,0.192491
+one Holm correction,small,,,,0.034149,0.204894
+one Holm correction,"Study 5, option 1",,,,0.081436,0.407182
+one Holm correction,level,,,,0.098152,0.407182
+one Holm correction,Study 1: better than both single cohorts (smallest of the three experiments),,,,0.193870,0.581610
+one Holm correction,"Study 4, Brier score, 100 own patients",,,,0.313095,0.626190
+one Holm correction,modern,,,,0.730772,0.730772

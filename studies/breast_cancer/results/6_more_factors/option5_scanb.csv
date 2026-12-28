@@ -1,0 +1,9 @@
+comparison,years,where,patients,events,C_clinical,C_model,diff,lo95,hi95,lo99,hi99
+main: clinical + genes - clinical,3,SCANB,2938,145,0.72579,0.73925,0.01346,-0.01499,0.04193,-0.02405,0.04983
+genes only - clinical,3,SCANB,2938,145,0.72579,0.66349,-0.06230,-0.11037,-0.01848,-0.12311,-0.00303
+clinical + one proliferation number - clinical,3,SCANB,2938,145,0.72579,0.71914,-0.00665,-0.02329,0.00888,-0.02895,0.01376
+clinical + all genes (200 components) - clinical,3,SCANB,2938,145,0.72579,0.72845,0.00266,-0.02615,0.03097,-0.03596,0.04037
+main: clinical + genes - clinical,5,SCANB,2938,250,0.72329,0.71469,-0.00860,-0.03149,0.01334,-0.03912,0.01880
+genes only - clinical,5,SCANB,2938,250,0.72329,0.62601,-0.09728,-0.13701,-0.05965,-0.14992,-0.04663
+clinical + one proliferation number - clinical,5,SCANB,2938,250,0.72329,0.71176,-0.01153,-0.02429,0.00023,-0.02833,0.00430
+clinical + all genes (200 components) - clinical,5,SCANB,2938,250,0.72329,0.71998,-0.00331,-0.02629,0.01942,-0.03399,0.02892

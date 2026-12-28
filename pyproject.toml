@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clinical-survival-bench"
+version = "0.2.1"
+description = "Benchmark survival models across cohorts: does combined training data predict better?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Prahalad Krishnakumar" }]
+keywords = ["survival analysis", "benchmark", "external validation", "cohorts"]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.8,<1.14",
+    "joblib>=1.3",
+    "cloudpickle>=3",
+    "lifelines>=0.30",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+boosting = ["xgboost>=2", "lightgbm>=4", "catboost>=1.2"]
+forest = ["scikit-survival>=0.25"]
+tabicl = ["tabicl>=2.2"]
+all = ["clinical-survival-bench[boosting,forest,tabicl]"]
+dev = ["pytest>=8", "ruff>=0.6", "build"]
+
+[project.urls]
+Repository = "https://github.com/PrahaladKrishnakumar/clinical-survival-bench"
+
+[project.scripts]
+clisub = "clinical_survival_bench.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clinical_survival_bench"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "docs", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:lifelines", "ignore::FutureWarning:lifelines", "ignore:Starting with pandas"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]

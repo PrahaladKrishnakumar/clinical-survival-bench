@@ -1,0 +1,38 @@
+# A study for the command line:  clisub run study.toml
+# Relative paths start at the folder of this file.
+
+output = "results"
+
+[data]
+path = "patients.csv"
+cohort = "dataset"      # column with the name of the cohort
+time = "time"           # follow-up, in any unit
+event = "event"         # 1 = event, 0 = censored
+missing = "error"       # or "impute"
+
+[[features]]
+name = "age"
+spline = true           # or a list of knots: [36, 50, 60, 75]
+
+[[features]]
+name = "nodes"
+transform = "log2p1"    # or "log", "sqrt"
+
+[[features]]
+name = "size"
+kind = "ordinal"
+levels = ["<=20", "20-50", ">50"]
+
+[[features]]
+name = "er_pos"
+kind = "binary"
+
+[design]
+kind = "cross_cohort"   # or "split", "learning_curve"
+same_size_repeats = 0
+
+[benchmark]
+horizons = [1095.75]    # same unit as the time column; here 3 years in days
+models = "installed"    # or "all", or a list: ["Cox", "Ridge", "XGBoost"]
+bootstrap = 2000
+best_set = false
