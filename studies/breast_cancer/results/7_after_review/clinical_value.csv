@@ -1,0 +1,446 @@
+study,what,where,models,value,se,lo,hi
+3,net benefit: own,10,mean of 12,0.207070,,,
+3,net benefit: own,20,mean of 12,0.127945,,,
+3,net benefit: own,30,mean of 12,0.072372,,,
+3,net benefit: own,40,mean of 12,0.040400,,,
+3,net benefit: own,mean 10-40,mean of 12,0.106729,,,
+3,net benefit: others only,10,mean of 12,0.211784,,,
+3,net benefit: others only,20,mean of 12,0.142150,,,
+3,net benefit: others only,30,mean of 12,0.095184,,,
+3,net benefit: others only,40,mean of 12,0.061217,,,
+3,net benefit: others only,mean 10-40,mean of 12,0.123936,,,
+3,net benefit: combined,10,mean of 12,0.211879,,,
+3,net benefit: combined,20,mean of 12,0.142774,,,
+3,net benefit: combined,30,mean of 12,0.095567,,,
+3,net benefit: combined,40,mean of 12,0.062704,,,
+3,net benefit: combined,mean 10-40,mean of 12,0.124701,,,
+3,net benefit: all,10,mean of 12,0.211151,,,
+3,net benefit: all,20,mean of 12,0.112545,,,
+3,net benefit: all,30,mean of 12,-0.014235,,,
+3,net benefit: all,40,mean of 12,-0.183274,,,
+3,net benefit: all,mean 10-40,mean of 12,0.039563,,,
+3,combined minus own,mean 10-40,mean of 12,0.017972,0.002900,0.011412,0.024532
+3,combined minus own,"Rotterdam, mean 10-40",mean of 12,0.016269,0.005219,0.004463,0.028075
+3,combined minus own,"GBSG2, mean 10-40",mean of 12,0.019637,0.009612,-0.002108,0.041382
+3,combined minus own,"METABRIC, mean 10-40",mean of 12,0.018010,0.006570,0.003148,0.032872
+3,combined minus own,10,mean of 12,0.004809,0.002451,-0.000736,0.010355
+3,combined minus own,"Rotterdam, 10",mean of 12,0.005153,0.004003,-0.003901,0.014208
+3,combined minus own,"GBSG2, 10",mean of 12,0.000663,0.002785,-0.005637,0.006962
+3,combined minus own,"METABRIC, 10",mean of 12,0.008612,0.005128,-0.002989,0.020213
+3,combined minus own,20,mean of 12,0.014829,0.003680,0.006504,0.023153
+3,combined minus own,"Rotterdam, 20",mean of 12,0.008365,0.003456,0.000547,0.016184
+3,combined minus own,"GBSG2, 20",mean of 12,0.017146,0.009418,-0.004159,0.038450
+3,combined minus own,"METABRIC, 20",mean of 12,0.018975,0.009047,-0.001490,0.039441
+3,combined minus own,30,mean of 12,0.023195,0.004898,0.012115,0.034275
+3,combined minus own,"Rotterdam, 30",mean of 12,0.022204,0.009288,0.001193,0.043216
+3,combined minus own,"GBSG2, 30",mean of 12,0.026104,0.016899,-0.012123,0.064331
+3,combined minus own,"METABRIC, 30",mean of 12,0.021276,0.008120,0.002908,0.039644
+3,combined minus own,40,mean of 12,0.022303,0.004561,0.011987,0.032620
+3,combined minus own,"Rotterdam, 40",mean of 12,0.028329,0.010578,0.004400,0.052258
+3,combined minus own,"GBSG2, 40",mean of 12,0.026407,0.012134,-0.001041,0.053855
+3,combined minus own,"METABRIC, 40",mean of 12,0.012173,0.009020,-0.008232,0.032579
+3,others only minus own,mean 10-40,mean of 12,0.017208,0.002858,0.010741,0.023674
+3,others only minus own,"Rotterdam, mean 10-40",mean of 12,0.016068,0.005502,0.003622,0.028514
+3,others only minus own,"GBSG2, mean 10-40",mean of 12,0.018281,0.009757,-0.003791,0.040354
+3,others only minus own,"METABRIC, mean 10-40",mean of 12,0.017274,0.006470,0.002638,0.031910
+3,others only minus own,10,mean of 12,0.004714,0.002421,-0.000762,0.010191
+3,others only minus own,"Rotterdam, 10",mean of 12,0.005307,0.004068,-0.003895,0.014509
+3,others only minus own,"GBSG2, 10",mean of 12,0.000652,0.003106,-0.006375,0.007679
+3,others only minus own,"METABRIC, 10",mean of 12,0.008183,0.004698,-0.002443,0.018810
+3,others only minus own,20,mean of 12,0.014205,0.003902,0.005378,0.023032
+3,others only minus own,"Rotterdam, 20",mean of 12,0.009352,0.003349,0.001777,0.016928
+3,others only minus own,"GBSG2, 20",mean of 12,0.015314,0.010366,-0.008135,0.038763
+3,others only minus own,"METABRIC, 20",mean of 12,0.017950,0.008765,-0.001879,0.037778
+3,others only minus own,30,mean of 12,0.022811,0.004696,0.012188,0.033434
+3,others only minus own,"Rotterdam, 30",mean of 12,0.021571,0.009479,0.000129,0.043014
+3,others only minus own,"GBSG2, 30",mean of 12,0.025043,0.015616,-0.010283,0.060368
+3,others only minus own,"METABRIC, 30",mean of 12,0.021820,0.008211,0.003246,0.040393
+3,others only minus own,40,mean of 12,0.020817,0.004518,0.010596,0.031037
+3,others only minus own,"Rotterdam, 40",mean of 12,0.027362,0.011247,0.001920,0.052804
+3,others only minus own,"GBSG2, 40",mean of 12,0.023414,0.012969,-0.005925,0.052753
+3,others only minus own,"METABRIC, 40",mean of 12,0.011674,0.009007,-0.008702,0.032050
+3,combined minus others only,mean 10-40,mean of 12,0.000764,0.000274,0.000146,0.001383
+3,combined minus others only,"Rotterdam, mean 10-40",mean of 12,0.000202,0.000435,-0.000782,0.001185
+3,combined minus others only,"GBSG2, mean 10-40",mean of 12,0.001356,0.000725,-0.000284,0.002996
+3,combined minus others only,"METABRIC, mean 10-40",mean of 12,0.000736,0.000363,-0.000085,0.001557
+3,combined minus others only,10,mean of 12,0.000095,0.000256,-0.000484,0.000674
+3,combined minus others only,20,mean of 12,0.000623,0.001069,-0.001794,0.003041
+3,combined minus others only,30,mean of 12,0.000384,0.000927,-0.001714,0.002481
+3,combined minus others only,40,mean of 12,0.001487,0.001095,-0.000990,0.003964
+3,combined minus all,mean 10-40,mean of 12,0.085138,0.003738,0.076681,0.093594
+3,combined minus all,"Rotterdam, mean 10-40",mean of 12,0.075199,0.004310,0.065450,0.084949
+3,combined minus all,"GBSG2, mean 10-40",mean of 12,0.051371,0.011482,0.025396,0.077345
+3,combined minus all,"METABRIC, mean 10-40",mean of 12,0.128843,0.007666,0.111502,0.146184
+3,combined minus all,10,mean of 12,0.000728,0.001467,-0.002591,0.004047
+3,combined minus all,20,mean of 12,0.030229,0.003989,0.021205,0.039253
+3,combined minus all,30,mean of 12,0.109802,0.005213,0.098009,0.121595
+3,combined minus all,40,mean of 12,0.245977,0.006949,0.230257,0.261697
+3,own minus all,mean 10-40,mean of 12,0.067166,0.004026,0.058057,0.076274
+3,own minus all,"Rotterdam, mean 10-40",mean of 12,0.058930,0.005610,0.046241,0.071620
+3,own minus all,"GBSG2, mean 10-40",mean of 12,0.031734,0.006555,0.016905,0.046562
+3,own minus all,"METABRIC, mean 10-40",mean of 12,0.110833,0.005302,0.098839,0.122827
+3,own minus all,10,mean of 12,-0.004081,0.001767,-0.008079,-0.000083
+3,own minus all,20,mean of 12,0.015400,0.004844,0.004443,0.026358
+3,own minus all,30,mean of 12,0.086607,0.006126,0.072750,0.100464
+3,own minus all,40,mean of 12,0.223674,0.005390,0.211480,0.235868
+3,oe: own,Rotterdam,mean of 12,1.023968,,,
+3,slope: own,Rotterdam,mean of 12,1.501940,,,
+3,oe: own,GBSG2,mean of 12,1.015918,,,
+3,slope: own,GBSG2,mean of 12,1.934778,,,
+3,oe: own,METABRIC,mean of 12,0.998624,,,
+3,slope: own,METABRIC,mean of 12,3.889031,,,
+3,oe: others only,Rotterdam,mean of 12,1.065243,,,
+3,slope: others only,Rotterdam,mean of 12,1.122642,,,
+3,oe: others only,GBSG2,mean of 12,1.132194,,,
+3,slope: others only,GBSG2,mean of 12,1.062923,,,
+3,oe: others only,METABRIC,mean of 12,0.860402,,,
+3,slope: others only,METABRIC,mean of 12,0.942900,,,
+3,oe: combined,Rotterdam,mean of 12,1.061382,,,
+3,slope: combined,Rotterdam,mean of 12,1.112137,,,
+3,oe: combined,GBSG2,mean of 12,1.106973,,,
+3,slope: combined,GBSG2,mean of 12,1.067438,,,
+3,oe: combined,METABRIC,mean of 12,0.877970,,,
+3,slope: combined,METABRIC,mean of 12,0.929566,,,
+3,net benefit: own,10,blend,0.208621,,,
+3,net benefit: own,20,blend,0.134167,,,
+3,net benefit: own,30,blend,0.081248,,,
+3,net benefit: own,40,blend,0.046397,,,
+3,net benefit: own,mean 10-40,blend,0.112220,,,
+3,net benefit: others only,10,blend,0.211715,,,
+3,net benefit: others only,20,blend,0.149724,,,
+3,net benefit: others only,30,blend,0.097278,,,
+3,net benefit: others only,40,blend,0.062700,,,
+3,net benefit: others only,mean 10-40,blend,0.126394,,,
+3,net benefit: combined,10,blend,0.212019,,,
+3,net benefit: combined,20,blend,0.147170,,,
+3,net benefit: combined,30,blend,0.098939,,,
+3,net benefit: combined,40,blend,0.063659,,,
+3,net benefit: combined,mean 10-40,blend,0.126997,,,
+3,net benefit: all,10,blend,0.211151,,,
+3,net benefit: all,20,blend,0.112545,,,
+3,net benefit: all,30,blend,-0.014235,,,
+3,net benefit: all,40,blend,-0.183274,,,
+3,net benefit: all,mean 10-40,blend,0.039563,,,
+3,combined minus own,mean 10-40,blend,0.014777,0.002668,0.008741,0.020812
+3,combined minus own,"Rotterdam, mean 10-40",blend,0.012959,0.004224,0.003403,0.022514
+3,combined minus own,"GBSG2, mean 10-40",blend,0.015695,0.008401,-0.003309,0.034699
+3,combined minus own,"METABRIC, mean 10-40",blend,0.015676,0.006792,0.000313,0.031040
+3,combined minus own,10,blend,0.003398,0.002815,-0.002969,0.009766
+3,combined minus own,"Rotterdam, 10",blend,0.002888,0.005417,-0.009365,0.015141
+3,combined minus own,"GBSG2, 10",blend,-0.001285,0.002785,-0.007586,0.005016
+3,combined minus own,"METABRIC, 10",blend,0.008592,0.005362,-0.003538,0.020722
+3,combined minus own,20,blend,0.013003,0.005164,0.001322,0.024685
+3,combined minus own,"Rotterdam, 20",blend,0.005345,0.005265,-0.006565,0.017256
+3,combined minus own,"GBSG2, 20",blend,0.011317,0.012484,-0.016924,0.039558
+3,combined minus own,"METABRIC, 20",blend,0.022348,0.011011,-0.002560,0.047256
+3,combined minus own,30,blend,0.017690,0.003393,0.010015,0.025365
+3,combined minus own,"Rotterdam, 30",blend,0.017446,0.007765,-0.000120,0.035011
+3,combined minus own,"GBSG2, 30",blend,0.017074,0.013151,-0.012675,0.046824
+3,combined minus own,"METABRIC, 30",blend,0.018551,0.008878,-0.001532,0.038635
+3,combined minus own,40,blend,0.017262,0.006972,0.001490,0.033034
+3,combined minus own,"Rotterdam, 40",blend,0.022840,0.014287,-0.009480,0.055159
+3,combined minus own,"GBSG2, 40",blend,0.025986,0.012229,-0.001678,0.053650
+3,combined minus own,"METABRIC, 40",blend,0.002961,0.010378,-0.020515,0.026437
+3,others only minus own,mean 10-40,blend,0.014174,0.002677,0.008118,0.020230
+3,others only minus own,"Rotterdam, mean 10-40",blend,0.013027,0.004454,0.002952,0.023102
+3,others only minus own,"GBSG2, mean 10-40",blend,0.014362,0.008684,-0.005282,0.034006
+3,others only minus own,"METABRIC, mean 10-40",blend,0.015133,0.006708,-0.000041,0.030307
+3,others only minus own,10,blend,0.003095,0.002763,-0.003157,0.009346
+3,others only minus own,"Rotterdam, 10",blend,0.002850,0.005386,-0.009333,0.015033
+3,others only minus own,"GBSG2, 10",blend,-0.001178,0.002727,-0.007346,0.004991
+3,others only minus own,"METABRIC, 10",blend,0.007611,0.005301,-0.004381,0.019604
+3,others only minus own,20,blend,0.015557,0.006120,0.001713,0.029402
+3,others only minus own,"Rotterdam, 20",blend,0.005981,0.004477,-0.004146,0.016108
+3,others only minus own,"GBSG2, 20",blend,0.017078,0.013644,-0.013786,0.047943
+3,others only minus own,"METABRIC, 20",blend,0.023613,0.011741,-0.002947,0.050172
+3,others only minus own,30,blend,0.016030,0.004154,0.006633,0.025427
+3,others only minus own,"Rotterdam, 30",blend,0.017753,0.006749,0.002485,0.033021
+3,others only minus own,"GBSG2, 30",blend,0.012155,0.013398,-0.018154,0.042464
+3,others only minus own,"METABRIC, 30",blend,0.018181,0.008428,-0.000885,0.037247
+3,others only minus own,40,blend,0.016303,0.006853,0.000800,0.031806
+3,others only minus own,"Rotterdam, 40",blend,0.023922,0.015384,-0.010878,0.058722
+3,others only minus own,"GBSG2, 40",blend,0.022411,0.014208,-0.009730,0.054552
+3,others only minus own,"METABRIC, 40",blend,0.002577,0.010767,-0.021780,0.026933
+3,combined minus others only,mean 10-40,blend,0.000603,0.000277,-0.000024,0.001229
+3,combined minus others only,"Rotterdam, mean 10-40",blend,-0.000068,0.000353,-0.000868,0.000731
+3,combined minus others only,"GBSG2, mean 10-40",blend,0.001333,0.000726,-0.000309,0.002976
+3,combined minus others only,"METABRIC, mean 10-40",blend,0.000543,0.000449,-0.000472,0.001559
+3,combined minus others only,10,blend,0.000304,0.000312,-0.000402,0.001010
+3,combined minus others only,20,blend,-0.002554,0.001540,-0.006037,0.000930
+3,combined minus others only,30,blend,0.001661,0.001364,-0.001424,0.004745
+3,combined minus others only,40,blend,0.000959,0.001668,-0.002814,0.004732
+3,combined minus all,mean 10-40,blend,0.087434,0.003763,0.078922,0.095945
+3,combined minus all,"Rotterdam, mean 10-40",blend,0.077302,0.004486,0.067154,0.087450
+3,combined minus all,"GBSG2, mean 10-40",blend,0.054013,0.011767,0.027395,0.080631
+3,combined minus all,"METABRIC, mean 10-40",blend,0.130986,0.007943,0.113018,0.148953
+3,combined minus all,10,blend,0.000868,0.001208,-0.001863,0.003600
+3,combined minus all,20,blend,0.034625,0.004408,0.024653,0.044598
+3,combined minus all,30,blend,0.113173,0.004967,0.101937,0.124410
+3,combined minus all,40,blend,0.246933,0.008470,0.227773,0.266093
+3,own minus all,mean 10-40,blend,0.072657,0.004171,0.063220,0.082093
+3,own minus all,"Rotterdam, mean 10-40",blend,0.064343,0.004928,0.053195,0.075492
+3,own minus all,"GBSG2, mean 10-40",blend,0.038318,0.007507,0.021337,0.055299
+3,own minus all,"METABRIC, mean 10-40",blend,0.115309,0.006020,0.101691,0.128928
+3,own minus all,10,blend,-0.002530,0.002209,-0.007527,0.002468
+3,own minus all,20,blend,0.021622,0.007279,0.005156,0.038088
+3,own minus all,30,blend,0.095483,0.004774,0.084683,0.106282
+3,own minus all,40,blend,0.229671,0.007314,0.213125,0.246217
+3,oe: own,Rotterdam,blend,1.022737,,,
+3,slope: own,Rotterdam,blend,1.128119,,,
+3,oe: own,GBSG2,blend,1.014096,,,
+3,slope: own,GBSG2,blend,1.229749,,,
+3,oe: own,METABRIC,blend,0.997137,,,
+3,slope: own,METABRIC,blend,1.104761,,,
+3,oe: others only,Rotterdam,blend,1.064514,,,
+3,slope: others only,Rotterdam,blend,1.186534,,,
+3,oe: others only,GBSG2,blend,1.131238,,,
+3,slope: others only,GBSG2,blend,1.117584,,,
+3,oe: others only,METABRIC,blend,0.857015,,,
+3,slope: others only,METABRIC,blend,1.004135,,,
+3,oe: combined,Rotterdam,blend,1.060709,,,
+3,slope: combined,Rotterdam,blend,1.170595,,,
+3,oe: combined,GBSG2,blend,1.105941,,,
+3,slope: combined,GBSG2,blend,1.118799,,,
+3,oe: combined,METABRIC,blend,0.875191,,,
+3,slope: combined,METABRIC,blend,0.987348,,,
+3,net benefit: own,10,Cox,0.200228,,,
+3,net benefit: own,20,Cox,0.127735,,,
+3,net benefit: own,30,Cox,0.075477,,,
+3,net benefit: own,40,Cox,0.041015,,,
+3,net benefit: own,mean 10-40,Cox,0.106576,,,
+3,net benefit: others only,10,Cox,0.212092,,,
+3,net benefit: others only,20,Cox,0.147023,,,
+3,net benefit: others only,30,Cox,0.100057,,,
+3,net benefit: others only,40,Cox,0.062183,,,
+3,net benefit: others only,mean 10-40,Cox,0.126688,,,
+3,net benefit: combined,10,Cox,0.212142,,,
+3,net benefit: combined,20,Cox,0.148126,,,
+3,net benefit: combined,30,Cox,0.099097,,,
+3,net benefit: combined,40,Cox,0.062274,,,
+3,net benefit: combined,mean 10-40,Cox,0.127337,,,
+3,net benefit: all,10,Cox,0.211151,,,
+3,net benefit: all,20,Cox,0.112545,,,
+3,net benefit: all,30,Cox,-0.014235,,,
+3,net benefit: all,40,Cox,-0.183274,,,
+3,net benefit: all,mean 10-40,Cox,0.039563,,,
+3,combined minus own,mean 10-40,Cox,0.020761,0.004896,0.009686,0.031837
+3,combined minus own,"Rotterdam, mean 10-40",Cox,0.023541,0.008368,0.004611,0.042471
+3,combined minus own,"GBSG2, mean 10-40",Cox,0.017936,0.011056,-0.007075,0.042946
+3,combined minus own,"METABRIC, mean 10-40",Cox,0.020808,0.007589,0.003639,0.037976
+3,combined minus own,10,Cox,0.011914,0.005867,-0.001357,0.025185
+3,combined minus own,"Rotterdam, 10",Cox,0.014682,0.012459,-0.013503,0.042867
+3,combined minus own,"GBSG2, 10",Cox,0.004850,0.004922,-0.006284,0.015984
+3,combined minus own,"METABRIC, 10",Cox,0.016211,0.011104,-0.008907,0.041329
+3,combined minus own,20,Cox,0.020391,0.005797,0.007277,0.033506
+3,combined minus own,"Rotterdam, 20",Cox,0.019656,0.005635,0.006910,0.032402
+3,combined minus own,"GBSG2, 20",Cox,0.015851,0.020799,-0.031201,0.062902
+3,combined minus own,"METABRIC, 20",Cox,0.025667,0.008587,0.006242,0.045093
+3,combined minus own,30,Cox,0.023620,0.006258,0.009465,0.037776
+3,combined minus own,"Rotterdam, 30",Cox,0.028713,0.011329,0.003084,0.054342
+3,combined minus own,"GBSG2, 30",Cox,0.019091,0.017641,-0.020815,0.058997
+3,combined minus own,"METABRIC, 30",Cox,0.023058,0.008470,0.003898,0.042218
+3,combined minus own,40,Cox,0.021259,0.008027,0.003102,0.039416
+3,combined minus own,"Rotterdam, 40",Cox,0.026899,0.013601,-0.003868,0.057666
+3,combined minus own,"GBSG2, 40",Cox,0.020826,0.014028,-0.010908,0.052559
+3,combined minus own,"METABRIC, 40",Cox,0.016052,0.008816,-0.003891,0.035994
+3,others only minus own,mean 10-40,Cox,0.020112,0.004941,0.008934,0.031290
+3,others only minus own,"Rotterdam, mean 10-40",Cox,0.023730,0.008594,0.004289,0.043170
+3,others only minus own,"GBSG2, mean 10-40",Cox,0.016314,0.011116,-0.008832,0.041460
+3,others only minus own,"METABRIC, mean 10-40",Cox,0.020293,0.007586,0.003131,0.037454
+3,others only minus own,10,Cox,0.011864,0.005454,-0.000473,0.024202
+3,others only minus own,"Rotterdam, 10",Cox,0.014826,0.012649,-0.013789,0.043440
+3,others only minus own,"GBSG2, 10",Cox,0.004040,0.004253,-0.005581,0.013661
+3,others only minus own,"METABRIC, 10",Cox,0.016727,0.009540,-0.004853,0.038308
+3,others only minus own,20,Cox,0.019288,0.006489,0.004608,0.033968
+3,others only minus own,"Rotterdam, 20",Cox,0.019641,0.005153,0.007984,0.031298
+3,others only minus own,"GBSG2, 20",Cox,0.014294,0.020800,-0.032760,0.061347
+3,others only minus own,"METABRIC, 20",Cox,0.023929,0.009080,0.003389,0.044470
+3,others only minus own,30,Cox,0.024580,0.005569,0.011982,0.037179
+3,others only minus own,"Rotterdam, 30",Cox,0.033789,0.011884,0.006906,0.060672
+3,others only minus own,"GBSG2, 30",Cox,0.018485,0.015922,-0.017532,0.054503
+3,others only minus own,"METABRIC, 30",Cox,0.021467,0.009231,0.000584,0.042350
+3,others only minus own,40,Cox,0.021168,0.007687,0.003778,0.038558
+3,others only minus own,"Rotterdam, 40",Cox,0.027875,0.014499,-0.004925,0.060675
+3,others only minus own,"GBSG2, 40",Cox,0.020564,0.018376,-0.021006,0.062135
+3,others only minus own,"METABRIC, 40",Cox,0.015065,0.008840,-0.004933,0.035063
+3,combined minus others only,mean 10-40,Cox,0.000649,0.000658,-0.000840,0.002138
+3,combined minus others only,"Rotterdam, mean 10-40",Cox,-0.000189,0.000321,-0.000915,0.000537
+3,combined minus others only,"GBSG2, mean 10-40",Cox,0.001622,0.001756,-0.002350,0.005594
+3,combined minus others only,"METABRIC, mean 10-40",Cox,0.000515,0.000643,-0.000940,0.001970
+3,combined minus others only,10,Cox,0.000050,0.001075,-0.002383,0.002483
+3,combined minus others only,20,Cox,0.001103,0.001483,-0.002252,0.004459
+3,combined minus others only,30,Cox,-0.000960,0.003168,-0.008126,0.006206
+3,combined minus others only,40,Cox,0.000091,0.003520,-0.007871,0.008053
+3,combined minus all,mean 10-40,Cox,0.087774,0.003413,0.080052,0.095496
+3,combined minus all,"Rotterdam, mean 10-40",Cox,0.077279,0.004022,0.068180,0.086378
+3,combined minus all,"GBSG2, mean 10-40",Cox,0.054039,0.009610,0.032298,0.075779
+3,combined minus all,"METABRIC, mean 10-40",Cox,0.132005,0.007981,0.113950,0.150059
+3,combined minus all,10,Cox,0.000991,0.001707,-0.002870,0.004852
+3,combined minus all,20,Cox,0.035581,0.003550,0.027550,0.043612
+3,combined minus all,30,Cox,0.113332,0.005594,0.100678,0.125986
+3,combined minus all,40,Cox,0.245547,0.008150,0.227110,0.263985
+3,own minus all,mean 10-40,Cox,0.067013,0.006618,0.052042,0.081983
+3,own minus all,"Rotterdam, mean 10-40",Cox,0.053738,0.008477,0.034562,0.072914
+3,own minus all,"GBSG2, mean 10-40",Cox,0.036103,0.011100,0.010994,0.061212
+3,own minus all,"METABRIC, mean 10-40",Cox,0.111197,0.008622,0.091693,0.130701
+3,own minus all,10,Cox,-0.010923,0.005059,-0.022367,0.000520
+3,own minus all,20,Cox,0.015190,0.007234,-0.001175,0.031555
+3,own minus all,30,Cox,0.089711,0.007700,0.072293,0.107130
+3,own minus all,40,Cox,0.224288,0.006813,0.208875,0.239702
+3,oe: own,Rotterdam,Cox,1.031251,,,
+3,slope: own,Rotterdam,Cox,0.475055,,,
+3,oe: own,GBSG2,Cox,1.038766,,,
+3,slope: own,GBSG2,Cox,0.592015,,,
+3,oe: own,METABRIC,Cox,1.007925,,,
+3,slope: own,METABRIC,Cox,0.379486,,,
+3,oe: others only,Rotterdam,Cox,1.024781,,,
+3,slope: others only,Rotterdam,Cox,1.086754,,,
+3,oe: others only,GBSG2,Cox,1.134406,,,
+3,slope: others only,GBSG2,Cox,1.185508,,,
+3,oe: others only,METABRIC,Cox,0.857549,,,
+3,slope: others only,METABRIC,Cox,0.864499,,,
+3,oe: combined,Rotterdam,Cox,1.023527,,,
+3,slope: combined,Rotterdam,Cox,1.081790,,,
+3,oe: combined,GBSG2,Cox,1.082476,,,
+3,slope: combined,GBSG2,Cox,1.176218,,,
+3,oe: combined,METABRIC,Cox,0.896503,,,
+3,slope: combined,METABRIC,Cox,0.882987,,,
+3,"combined minus own, full bootstrap",mean 10-40,Cox,0.020761,0.005264,0.010444,0.031079
+3,"others only minus own, full bootstrap",mean 10-40,Cox,0.020112,0.005621,0.009096,0.031128
+3,"combined minus all, full bootstrap",mean 10-40,Cox,0.087774,0.005059,0.077859,0.097689
+"6, SCAN-B",net benefit: own,mean 5-20,Cox,0.023965,,,
+"6, SCAN-B",net benefit: others only,mean 5-20,Cox,0.029654,,,
+"6, SCAN-B","net benefit: others only, shifted",mean 5-20,Cox,0.033538,,,
+"6, SCAN-B",net benefit: combined,mean 5-20,Cox,0.033314,,,
+"6, SCAN-B",net benefit: all,mean 5-20,Cox,-0.022236,,,
+"6, SCAN-B",combined minus own,mean 5-20,Cox,0.009349,0.006130,-0.002665,0.021363
+"6, SCAN-B",others only minus own,mean 5-20,Cox,0.005689,0.006697,-0.007438,0.018816
+"6, SCAN-B","others only, shifted minus own",mean 5-20,Cox,0.009574,0.005375,-0.000961,0.020109
+"6, SCAN-B","others only, shifted minus others only",mean 5-20,Cox,0.003885,0.003661,-0.003291,0.011061
+"6, SCAN-B",combined minus all,mean 5-20,Cox,0.055550,0.004174,0.047369,0.063731
+"6, SCAN-B",own minus all,mean 5-20,Cox,0.046201,0.007040,0.032403,0.059999
+"6, SCAN-B",others only minus all,mean 5-20,Cox,0.051890,0.004013,0.044025,0.059755
+"6, SCAN-B",net benefit: own,5,Cox,0.059654,,,
+"6, SCAN-B",net benefit: others only,5,Cox,0.061086,,,
+"6, SCAN-B","net benefit: others only, shifted",5,Cox,0.062390,,,
+"6, SCAN-B",net benefit: combined,5,Cox,0.064541,,,
+"6, SCAN-B",net benefit: all,5,Cox,0.061086,,,
+"6, SCAN-B",combined minus own,5,Cox,0.004887,0.004930,-0.004776,0.014550
+"6, SCAN-B",others only minus own,5,Cox,0.001432,0.004683,-0.007746,0.010609
+"6, SCAN-B","others only, shifted minus own",5,Cox,0.002736,0.004889,-0.006847,0.012318
+"6, SCAN-B","others only, shifted minus others only",5,Cox,0.001304,0.003622,-0.005795,0.008403
+"6, SCAN-B",combined minus all,5,Cox,0.003455,0.001847,-0.000166,0.007076
+"6, SCAN-B",own minus all,5,Cox,-0.001432,0.004523,-0.010297,0.007434
+"6, SCAN-B",others only minus all,5,Cox,0.000000,0.001170,-0.002293,0.002293
+"6, SCAN-B",net benefit: own,10,Cox,0.025063,,,
+"6, SCAN-B",net benefit: others only,10,Cox,0.034961,,,
+"6, SCAN-B","net benefit: others only, shifted",10,Cox,0.037211,,,
+"6, SCAN-B",net benefit: combined,10,Cox,0.035362,,,
+"6, SCAN-B",net benefit: all,10,Cox,0.008924,,,
+"6, SCAN-B",combined minus own,10,Cox,0.010299,0.009139,-0.007614,0.028213
+"6, SCAN-B",others only minus own,10,Cox,0.009898,0.009181,-0.008097,0.027893
+"6, SCAN-B","others only, shifted minus own",10,Cox,0.012148,0.008558,-0.004626,0.028922
+"6, SCAN-B","others only, shifted minus others only",10,Cox,0.002250,0.004706,-0.006973,0.011473
+"6, SCAN-B",combined minus all,10,Cox,0.026438,0.004204,0.018199,0.034678
+"6, SCAN-B",own minus all,10,Cox,0.016139,0.009028,-0.001555,0.033833
+"6, SCAN-B",others only minus all,10,Cox,0.026037,0.003870,0.018451,0.033623
+"6, SCAN-B",net benefit: own,15,Cox,0.014861,,,
+"6, SCAN-B",net benefit: others only,15,Cox,0.019454,,,
+"6, SCAN-B","net benefit: others only, shifted",15,Cox,0.024834,,,
+"6, SCAN-B",net benefit: combined,15,Cox,0.024498,,,
+"6, SCAN-B",net benefit: all,15,Cox,-0.049375,,,
+"6, SCAN-B",combined minus own,15,Cox,0.009637,0.010245,-0.010444,0.029718
+"6, SCAN-B",others only minus own,15,Cox,0.004594,0.010728,-0.016432,0.025620
+"6, SCAN-B","others only, shifted minus own",15,Cox,0.009974,0.009161,-0.007981,0.027929
+"6, SCAN-B","others only, shifted minus others only",15,Cox,0.005380,0.006230,-0.006831,0.017591
+"6, SCAN-B",combined minus all,15,Cox,0.073873,0.005766,0.062572,0.085174
+"6, SCAN-B",own minus all,15,Cox,0.064236,0.010820,0.043028,0.085444
+"6, SCAN-B",others only minus all,15,Cox,0.068829,0.006195,0.056687,0.080972
+"6, SCAN-B",net benefit: own,20,Cox,0.007657,,,
+"6, SCAN-B",net benefit: others only,20,Cox,0.009981,,,
+"6, SCAN-B","net benefit: others only, shifted",20,Cox,0.017250,,,
+"6, SCAN-B",net benefit: combined,20,Cox,0.015270,,,
+"6, SCAN-B",net benefit: all,20,Cox,-0.114961,,,
+"6, SCAN-B",combined minus own,20,Cox,0.007612,0.007800,-0.007675,0.022900
+"6, SCAN-B",others only minus own,20,Cox,0.002324,0.009217,-0.015742,0.020390
+"6, SCAN-B","others only, shifted minus own",20,Cox,0.009592,0.007176,-0.004472,0.023657
+"6, SCAN-B","others only, shifted minus others only",20,Cox,0.007269,0.006205,-0.004893,0.019430
+"6, SCAN-B",combined minus all,20,Cox,0.130231,0.006753,0.116994,0.143467
+"6, SCAN-B",own minus all,20,Cox,0.122618,0.009614,0.103774,0.141462
+"6, SCAN-B",others only minus all,20,Cox,0.124942,0.007156,0.110915,0.138969
+"6, SCAN-B",oe: own,mean,Cox,1.035469,,,
+"6, SCAN-B",oe: others only,mean,Cox,0.615213,,,
+"6, SCAN-B","oe: others only, shifted",mean,Cox,1.008064,,,
+"6, SCAN-B",oe: combined,mean,Cox,0.710084,,,
+"6, SCAN-B",slope: own,mean,Cox,0.722939,,,
+"6, SCAN-B",slope: others only,mean,Cox,0.998818,,,
+"6, SCAN-B","slope: others only, shifted",mean,Cox,0.861804,,,
+"6, SCAN-B",slope: combined,mean,Cox,1.033713,,,
+"6, small cohorts",net benefit: own,mean 10-40,Cox,0.047452,,,
+"6, small cohorts",net benefit: others only,mean 10-40,Cox,0.052705,,,
+"6, small cohorts","net benefit: others only, shifted",mean 10-40,Cox,0.065081,,,
+"6, small cohorts",net benefit: combined,mean 10-40,Cox,0.057160,,,
+"6, small cohorts",net benefit: all,mean 10-40,Cox,-0.069874,,,
+"6, small cohorts",combined minus own,mean 10-40,Cox,0.009708,0.007487,-0.004967,0.024383
+"6, small cohorts",others only minus own,mean 10-40,Cox,0.005254,0.008223,-0.010864,0.021372
+"6, small cohorts","others only, shifted minus own",mean 10-40,Cox,0.017629,0.007332,0.003258,0.032000
+"6, small cohorts","others only, shifted minus others only",mean 10-40,Cox,0.012376,0.003520,0.005476,0.019275
+"6, small cohorts",combined minus all,mean 10-40,Cox,0.127034,0.009726,0.107970,0.146097
+"6, small cohorts",own minus all,mean 10-40,Cox,0.117326,0.013262,0.091332,0.143319
+"6, small cohorts",others only minus all,mean 10-40,Cox,0.122579,0.009576,0.103810,0.141348
+"6, small cohorts",net benefit: own,10,Cox,0.121439,,,
+"6, small cohorts",net benefit: others only,10,Cox,0.119430,,,
+"6, small cohorts","net benefit: others only, shifted",10,Cox,0.123182,,,
+"6, small cohorts",net benefit: combined,10,Cox,0.121192,,,
+"6, small cohorts",net benefit: all,10,Cox,0.121266,,,
+"6, small cohorts",combined minus own,10,Cox,-0.000247,0.006493,-0.012973,0.012479
+"6, small cohorts",others only minus own,10,Cox,-0.002009,0.006626,-0.014996,0.010977
+"6, small cohorts","others only, shifted minus own",10,Cox,0.001742,0.006378,-0.010758,0.014243
+"6, small cohorts","others only, shifted minus others only",10,Cox,0.003752,0.004469,-0.005007,0.012511
+"6, small cohorts",combined minus all,10,Cox,-0.000073,0.003258,-0.006459,0.006312
+"6, small cohorts",own minus all,10,Cox,0.000174,0.005866,-0.011323,0.011670
+"6, small cohorts",others only minus all,10,Cox,-0.001836,0.003495,-0.008685,0.005014
+"6, small cohorts",net benefit: own,20,Cox,0.058269,,,
+"6, small cohorts",net benefit: others only,20,Cox,0.066340,,,
+"6, small cohorts","net benefit: others only, shifted",20,Cox,0.077586,,,
+"6, small cohorts",net benefit: combined,20,Cox,0.068351,,,
+"6, small cohorts",net benefit: all,20,Cox,0.011424,,,
+"6, small cohorts",combined minus own,20,Cox,0.010081,0.011995,-0.013429,0.033592
+"6, small cohorts",others only minus own,20,Cox,0.008070,0.012845,-0.017107,0.033247
+"6, small cohorts","others only, shifted minus own",20,Cox,0.019317,0.011931,-0.004068,0.042701
+"6, small cohorts","others only, shifted minus others only",20,Cox,0.011246,0.008269,-0.004960,0.027453
+"6, small cohorts",combined minus all,20,Cox,0.056927,0.007583,0.042064,0.071790
+"6, small cohorts",own minus all,20,Cox,0.046846,0.013783,0.019830,0.073861
+"6, small cohorts",others only minus all,20,Cox,0.054916,0.007730,0.039766,0.070066
+"6, small cohorts",net benefit: own,30,Cox,0.024019,,,
+"6, small cohorts",net benefit: others only,30,Cox,0.029474,,,
+"6, small cohorts","net benefit: others only, shifted",30,Cox,0.045873,,,
+"6, small cohorts",net benefit: combined,30,Cox,0.032957,,,
+"6, small cohorts",net benefit: all,30,Cox,-0.129801,,,
+"6, small cohorts",combined minus own,30,Cox,0.008938,0.012128,-0.014832,0.032709
+"6, small cohorts",others only minus own,30,Cox,0.005455,0.013459,-0.020925,0.031836
+"6, small cohorts","others only, shifted minus own",30,Cox,0.021855,0.011261,-0.000217,0.043926
+"6, small cohorts","others only, shifted minus others only",30,Cox,0.016399,0.008818,-0.000883,0.033682
+"6, small cohorts",combined minus all,30,Cox,0.162759,0.013540,0.136220,0.189297
+"6, small cohorts",own minus all,30,Cox,0.153820,0.018799,0.116975,0.190666
+"6, small cohorts",others only minus all,30,Cox,0.159275,0.014184,0.131474,0.187077
+"6, small cohorts",net benefit: own,40,Cox,0.013635,,,
+"6, small cohorts",net benefit: others only,40,Cox,0.015025,,,
+"6, small cohorts","net benefit: others only, shifted",40,Cox,0.024609,,,
+"6, small cohorts",net benefit: combined,40,Cox,0.013774,,,
+"6, small cohorts",net benefit: all,40,Cox,-0.318102,,,
+"6, small cohorts",combined minus own,40,Cox,0.000139,0.011679,-0.022752,0.023030
+"6, small cohorts",others only minus own,40,Cox,0.001390,0.012555,-0.023218,0.025998
+"6, small cohorts","others only, shifted minus own",40,Cox,0.010974,0.011430,-0.011429,0.033376
+"6, small cohorts","others only, shifted minus others only",40,Cox,0.009584,0.008764,-0.007594,0.026762
+"6, small cohorts",combined minus all,40,Cox,0.331876,0.020281,0.292125,0.371626
+"6, small cohorts",own minus all,40,Cox,0.331737,0.022290,0.288049,0.375425
+"6, small cohorts",others only minus all,40,Cox,0.333127,0.020833,0.292293,0.373960
+"6, small cohorts",oe: own,mean,Cox,0.989625,,,
+"6, small cohorts",oe: others only,mean,Cox,0.880751,,,
+"6, small cohorts","oe: others only, shifted",mean,Cox,0.984959,,,
+"6, small cohorts",oe: combined,mean,Cox,0.889702,,,
+"6, small cohorts",slope: own,mean,Cox,0.740313,,,
+"6, small cohorts",slope: others only,mean,Cox,1.223010,,,
+"6, small cohorts","slope: others only, shifted",mean,Cox,1.190761,,,
+"6, small cohorts",slope: combined,mean,Cox,1.211350,,,

@@ -25,5 +25,6 @@ Over all 13 main tests of the paper, the corrected p of test 1 is 0.20 and of te
 | `training_uncertainty.csv`, `learning_curve_each_split.csv.gz`, `draws_of_100_own_patients.csv` | Studies 1 to 3 of the paper, with the chance in the training patients |
 | `options_ten_splits.csv` | Study 5 of the paper, options 1 to 4, over the ten splits |
 | `final_checks.csv`, `models_at_100.csv` | **Not planned: made after all results were known.** The small cohorts with one cohort removed each time, an interval from the three cohorts only, one correction for all 13 main tests, and the C-index of each model with 100 own patients |
+| `clinical_value.csv`, `calibration_curve.csv`, `calibration_each_split.csv`, `decision_curve.csv`, `decision_each_split.csv.gz` | **Exploratory: made after all other results were known.** Calibration and decision curves (net benefit) with 100 own patients |
 | `holm.csv` | Correction for many tests, all studies |
 | `patients_until_small_gain.csv` | Number of own patients at which the gain falls below 0.01 |

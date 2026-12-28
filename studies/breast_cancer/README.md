@@ -52,6 +52,10 @@ python uncertainty.py            # studies 2 to 4 with the chance in the trainin
 python why_scanb.py              # exploratory: why did other cohorts not help in SCAN-B?
 python summary_studies.py && python summary_new.py && python holm.py   # the tables, in this order
 python final_checks.py           # not planned: checks made after all results were known
+# exploratory, also after all results were known: calibration and decision curves
+python clinical_value.py study3 && python clinical_value.py boot3 400
+python clinical_value.py scanb 250 && python clinical_value.py small 100
+python summary_clinical.py
 ```
 
 The number is the count of bootstrap repeats.

@@ -15,11 +15,13 @@ The study scripts were cleaned for this repository. Then they were run again, an
 | 6, option 5 without GSE19615 | All steps, compared with an independent run of the first code | All four tables agree exactly |
 | 6, stability of option 5 | 42 runs and all the checks | Both tables agree exactly with the first code |
 | 6, GEO data | The seven Affymetrix and Illumina cohorts, built again from the GEO files | The same patients and gene values |
-| 7, exploratory SCAN-B analysis, 200 draws, each split of the learning curve | All steps, from the source files and the stored predictions of study 4 | All four tables agree. One of 5,070 values differs in the last digit (0.000006) |
+| 7, all estimates | All steps, from the source files and the stored predictions of study 4 | All tables agree except the values from the bootstrap repeats of the four main tests (see below). One C-index of 5,070 differs by 0.000006 |
+| 7, uncertainty of the training (studies 2 to 4) | The full bootstrap, 400 repeats | The table agrees |
+| 7, calibration and decision curves | The part with the 12 models and ten splits | All tables agree (rounding only) |
 
 Not checked again:
 
-- Study 7, the four main tests: the bootstrap repeats take some hours. The tables are from the first run of the same calculations. Only the file paths and the code format changed.
+- Study 7, the intervals and p values of the four main tests, and of the calibration and decision curves for the Cox model. They need 100 to 400 bootstrap repeats, and the check used only a few. The published values are from the first run of the same calculations.
 - The download of the 4,062 METABRIC genes and of the SCAN-B expression file. The check used the stored gene tables of the published study.
 - The addresses of the METABRIC clinical data are the same as in the study, but the check read files that were already on the computer.
 - cBioPortal and `gene_info` can change. Then the numbers can be different. `datasets.py` gives a warning if the clinical table changes.

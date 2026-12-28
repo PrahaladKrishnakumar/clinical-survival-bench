@@ -1,0 +1,1171 @@
+test,split,arm,model,oe,slope
+GBSG2,0,combined,L1,1.00775,1.36987
+GBSG2,0,combined,ElasticNet,1.00783,1.37002
+GBSG2,0,combined,Ridge,1.00785,1.37006
+GBSG2,0,combined,ExtraTrees,0.97562,1.04218
+GBSG2,0,combined,XGBoost,1.02606,1.34716
+GBSG2,0,combined,CatBoost,1.02145,1.30648
+GBSG2,0,combined,LightGBM,1.03041,1.25301
+GBSG2,0,combined,SVM,1.09850,1.02118
+GBSG2,0,combined,NeuralNet,0.99390,1.38088
+GBSG2,0,combined,TabICL,1.04525,1.21795
+GBSG2,0,combined,Cox,0.97626,1.42717
+GBSG2,0,combined,Forest,1.03055,1.37954
+GBSG2,0,combined,blend,1.01749,1.35445
+GBSG2,0,others only,L1,1.03046,1.35648
+GBSG2,0,others only,ElasticNet,1.03061,1.35691
+GBSG2,0,others only,Ridge,1.02883,1.35158
+GBSG2,0,others only,ExtraTrees,1.07660,1.12353
+GBSG2,0,others only,XGBoost,1.07454,1.26554
+GBSG2,0,others only,CatBoost,1.04559,1.26082
+GBSG2,0,others only,LightGBM,1.05998,1.20104
+GBSG2,0,others only,SVM,1.11678,1.01181
+GBSG2,0,others only,NeuralNet,1.02324,1.39033
+GBSG2,0,others only,TabICL,1.06851,1.20605
+GBSG2,0,others only,Cox,1.06580,1.43938
+GBSG2,0,others only,Forest,1.04793,1.36895
+GBSG2,0,others only,blend,1.05512,1.34372
+GBSG2,0,own,L1,0.80964,1.22385
+GBSG2,0,own,ElasticNet,0.80031,1.12366
+GBSG2,0,own,Ridge,0.79147,1.27863
+GBSG2,0,own,ExtraTrees,0.84090,1.79769
+GBSG2,0,own,XGBoost,0.71814,0.64523
+GBSG2,0,own,CatBoost,0.85712,1.26921
+GBSG2,0,own,LightGBM,0.71405,0.44431
+GBSG2,0,own,SVM,0.86249,1.09051
+GBSG2,0,own,NeuralNet,0.79429,0.92536
+GBSG2,0,own,TabICL,0.85788,0.53822
+GBSG2,0,own,Cox,0.92066,0.63050
+GBSG2,0,own,Forest,0.83189,2.03129
+GBSG2,0,own,blend,0.81250,1.56205
+GBSG2,1,combined,L1,1.13902,0.79600
+GBSG2,1,combined,ElasticNet,1.13907,0.79618
+GBSG2,1,combined,Ridge,1.13909,0.79623
+GBSG2,1,combined,ExtraTrees,1.12213,0.63001
+GBSG2,1,combined,XGBoost,1.17434,0.65092
+GBSG2,1,combined,CatBoost,1.15196,0.69511
+GBSG2,1,combined,LightGBM,1.16328,0.66818
+GBSG2,1,combined,SVM,1.21861,0.64533
+GBSG2,1,combined,NeuralNet,1.13839,0.80871
+GBSG2,1,combined,TabICL,1.20573,0.62287
+GBSG2,1,combined,Cox,1.08737,0.83298
+GBSG2,1,combined,Forest,1.14309,0.82367
+GBSG2,1,combined,blend,1.15085,0.76281
+GBSG2,1,others only,L1,1.16242,0.79563
+GBSG2,1,others only,ElasticNet,1.16249,0.79584
+GBSG2,1,others only,Ridge,1.16178,0.79251
+GBSG2,1,others only,ExtraTrees,1.19083,0.70454
+GBSG2,1,others only,XGBoost,1.22062,0.64128
+GBSG2,1,others only,CatBoost,1.18489,0.68040
+GBSG2,1,others only,LightGBM,1.20442,0.65860
+GBSG2,1,others only,SVM,1.24925,0.63535
+GBSG2,1,others only,NeuralNet,1.16494,0.81348
+GBSG2,1,others only,TabICL,1.23536,0.59897
+GBSG2,1,others only,Cox,1.19267,0.85870
+GBSG2,1,others only,Forest,1.17523,0.78840
+GBSG2,1,others only,blend,1.19140,0.76542
+GBSG2,1,own,L1,1.00553,0.55726
+GBSG2,1,own,ElasticNet,1.00261,0.51318
+GBSG2,1,own,Ridge,0.99156,0.47051
+GBSG2,1,own,ExtraTrees,0.97206,0.87454
+GBSG2,1,own,XGBoost,1.04728,0.58547
+GBSG2,1,own,CatBoost,1.00827,0.77107
+GBSG2,1,own,LightGBM,1.05610,0.50913
+GBSG2,1,own,SVM,0.87993,0.85861
+GBSG2,1,own,NeuralNet,0.94290,0.46882
+GBSG2,1,own,TabICL,0.99128,0.51960
+GBSG2,1,own,Cox,1.01283,0.45594
+GBSG2,1,own,Forest,0.98250,1.06800
+GBSG2,1,own,blend,0.98899,0.77255
+GBSG2,2,combined,L1,1.14658,1.07021
+GBSG2,2,combined,ElasticNet,1.14664,1.07031
+GBSG2,2,combined,Ridge,1.14666,1.07034
+GBSG2,2,combined,ExtraTrees,1.10992,0.92523
+GBSG2,2,combined,XGBoost,1.20401,0.97885
+GBSG2,2,combined,CatBoost,1.19569,0.95649
+GBSG2,2,combined,LightGBM,1.19997,0.88973
+GBSG2,2,combined,SVM,1.24699,1.15593
+GBSG2,2,combined,NeuralNet,1.14382,1.09923
+GBSG2,2,combined,TabICL,1.23454,0.88661
+GBSG2,2,combined,Cox,1.12073,1.18861
+GBSG2,2,combined,Forest,1.15412,1.05409
+GBSG2,2,combined,blend,1.16930,1.08071
+GBSG2,2,others only,L1,1.16623,1.06794
+GBSG2,2,others only,ElasticNet,1.16631,1.06806
+GBSG2,2,others only,Ridge,1.16557,1.06604
+GBSG2,2,others only,ExtraTrees,1.23641,0.92385
+GBSG2,2,others only,XGBoost,1.25233,0.98109
+GBSG2,2,others only,CatBoost,1.20344,1.03081
+GBSG2,2,others only,LightGBM,1.22164,0.93085
+GBSG2,2,others only,SVM,1.27183,1.20824
+GBSG2,2,others only,NeuralNet,1.16448,1.10521
+GBSG2,2,others only,TabICL,1.25617,0.89407
+GBSG2,2,others only,Cox,1.19731,1.19519
+GBSG2,2,others only,Forest,1.17899,1.09900
+GBSG2,2,others only,blend,1.20553,1.10387
+GBSG2,2,own,L1,0.90881,1.01390
+GBSG2,2,own,ElasticNet,0.91059,0.86521
+GBSG2,2,own,Ridge,0.90952,0.94091
+GBSG2,2,own,ExtraTrees,0.90796,1.13005
+GBSG2,2,own,XGBoost,0.91425,0.56059
+GBSG2,2,own,CatBoost,0.95019,0.92705
+GBSG2,2,own,LightGBM,0.90824,0.80892
+GBSG2,2,own,SVM,0.83428,0.94047
+GBSG2,2,own,NeuralNet,0.90594,0.62826
+GBSG2,2,own,TabICL,0.93041,0.51479
+GBSG2,2,own,Cox,0.96077,0.87666
+GBSG2,2,own,Forest,0.91803,1.39459
+GBSG2,2,own,blend,0.91227,0.98699
+GBSG2,3,combined,L1,1.13640,1.31880
+GBSG2,3,combined,ElasticNet,1.13646,1.31805
+GBSG2,3,combined,Ridge,1.13647,1.31780
+GBSG2,3,combined,ExtraTrees,1.10790,0.99602
+GBSG2,3,combined,XGBoost,1.17216,1.25082
+GBSG2,3,combined,CatBoost,1.15856,1.27315
+GBSG2,3,combined,LightGBM,1.17248,1.21337
+GBSG2,3,combined,SVM,1.27345,1.19454
+GBSG2,3,combined,NeuralNet,1.15181,1.28437
+GBSG2,3,combined,TabICL,1.21025,1.12029
+GBSG2,3,combined,Cox,1.11729,1.30791
+GBSG2,3,combined,Forest,1.15457,1.35985
+GBSG2,3,combined,blend,1.15914,1.31606
+GBSG2,3,others only,L1,1.15445,1.30144
+GBSG2,3,others only,ElasticNet,1.15452,1.30064
+GBSG2,3,others only,Ridge,1.15389,1.30819
+GBSG2,3,others only,ExtraTrees,1.23423,0.89900
+GBSG2,3,others only,XGBoost,1.21657,1.17003
+GBSG2,3,others only,CatBoost,1.17343,1.28315
+GBSG2,3,others only,LightGBM,1.18938,1.20988
+GBSG2,3,others only,SVM,1.28528,1.17771
+GBSG2,3,others only,NeuralNet,1.16781,1.27142
+GBSG2,3,others only,TabICL,1.23129,1.07938
+GBSG2,3,others only,Cox,1.20026,1.33533
+GBSG2,3,others only,Forest,1.16602,1.33715
+GBSG2,3,others only,blend,1.19267,1.29246
+GBSG2,3,own,L1,0.96011,1.55497
+GBSG2,3,own,ElasticNet,0.97294,0.88549
+GBSG2,3,own,Ridge,0.97364,1.02590
+GBSG2,3,own,ExtraTrees,0.97035,1.44817
+GBSG2,3,own,XGBoost,0.96841,0.73530
+GBSG2,3,own,CatBoost,0.98429,0.85530
+GBSG2,3,own,LightGBM,0.97969,0.74933
+GBSG2,3,own,SVM,0.94667,1.21812
+GBSG2,3,own,NeuralNet,0.97345,0.85095
+GBSG2,3,own,TabICL,1.03744,0.51187
+GBSG2,3,own,Cox,0.99779,0.34853
+GBSG2,3,own,Forest,0.97671,2.12803
+GBSG2,3,own,blend,0.97801,1.06524
+GBSG2,4,combined,L1,0.97748,1.24048
+GBSG2,4,combined,ElasticNet,0.97830,1.23171
+GBSG2,4,combined,Ridge,0.97857,1.22918
+GBSG2,4,combined,ExtraTrees,0.96750,1.18059
+GBSG2,4,combined,XGBoost,0.99831,1.05912
+GBSG2,4,combined,CatBoost,0.98920,1.08757
+GBSG2,4,combined,LightGBM,1.00219,1.03720
+GBSG2,4,combined,SVM,1.10188,0.72428
+GBSG2,4,combined,NeuralNet,1.00046,1.13679
+GBSG2,4,combined,TabICL,1.02489,1.01173
+GBSG2,4,combined,Cox,0.98424,1.15217
+GBSG2,4,combined,Forest,1.01165,1.25403
+GBSG2,4,combined,blend,1.00013,1.16085
+GBSG2,4,others only,L1,0.98528,1.23709
+GBSG2,4,others only,ElasticNet,0.98521,1.23782
+GBSG2,4,others only,Ridge,0.98630,1.22644
+GBSG2,4,others only,ExtraTrees,1.05744,1.10952
+GBSG2,4,others only,XGBoost,1.03502,1.06744
+GBSG2,4,others only,CatBoost,1.02093,1.08598
+GBSG2,4,others only,LightGBM,1.02064,1.08102
+GBSG2,4,others only,SVM,1.10571,0.76602
+GBSG2,4,others only,NeuralNet,1.00583,1.14393
+GBSG2,4,others only,TabICL,1.03206,1.01007
+GBSG2,4,others only,Cox,1.02605,1.16959
+GBSG2,4,others only,Forest,1.03089,1.31308
+GBSG2,4,others only,blend,1.02327,1.17318
+GBSG2,4,own,L1,0.97786,0.42142
+GBSG2,4,own,ElasticNet,0.99079,0.66721
+GBSG2,4,own,Ridge,0.97216,0.40774
+GBSG2,4,own,ExtraTrees,0.93489,0.58384
+GBSG2,4,own,XGBoost,0.93750,0.95780
+GBSG2,4,own,CatBoost,0.96008,0.69716
+GBSG2,4,own,LightGBM,0.92313,0.96221
+GBSG2,4,own,SVM,1.02635,3.70657
+GBSG2,4,own,NeuralNet,0.95000,0.37502
+GBSG2,4,own,TabICL,0.96490,0.38545
+GBSG2,4,own,Cox,1.00314,0.37644
+GBSG2,4,own,Forest,0.97359,1.47087
+GBSG2,4,own,blend,0.96703,0.73568
+GBSG2,5,combined,L1,1.06759,0.98701
+GBSG2,5,combined,ElasticNet,1.06771,0.98787
+GBSG2,5,combined,Ridge,1.06638,0.97630
+GBSG2,5,combined,ExtraTrees,1.13441,0.87471
+GBSG2,5,combined,XGBoost,1.09801,0.84913
+GBSG2,5,combined,CatBoost,1.09316,0.84866
+GBSG2,5,combined,LightGBM,1.09908,0.91080
+GBSG2,5,combined,SVM,1.19475,0.58611
+GBSG2,5,combined,NeuralNet,1.07285,0.94962
+GBSG2,5,combined,TabICL,1.11429,0.79070
+GBSG2,5,combined,Cox,1.11943,0.97314
+GBSG2,5,combined,Forest,1.08183,0.98414
+GBSG2,5,combined,blend,1.09970,0.94145
+GBSG2,5,others only,L1,1.06640,0.99310
+GBSG2,5,others only,ElasticNet,1.06652,0.99396
+GBSG2,5,others only,Ridge,1.06511,0.98180
+GBSG2,5,others only,ExtraTrees,1.13325,0.81286
+GBSG2,5,others only,XGBoost,1.12075,0.79923
+GBSG2,5,others only,CatBoost,1.08052,0.85291
+GBSG2,5,others only,LightGBM,1.10030,0.81120
+GBSG2,5,others only,SVM,1.20441,0.58240
+GBSG2,5,others only,NeuralNet,1.07396,0.95174
+GBSG2,5,others only,TabICL,1.11879,0.78131
+GBSG2,5,others only,Cox,1.11080,0.97320
+GBSG2,5,others only,Forest,1.08883,0.96002
+GBSG2,5,others only,blend,1.10121,0.92056
+GBSG2,5,own,L1,1.19495,
+GBSG2,5,own,ElasticNet,1.20313,
+GBSG2,5,own,Ridge,1.14243,1.67431
+GBSG2,5,own,ExtraTrees,1.16090,1.58050
+GBSG2,5,own,XGBoost,1.08506,0.42171
+GBSG2,5,own,CatBoost,1.12614,1.04755
+GBSG2,5,own,LightGBM,1.09287,0.70940
+GBSG2,5,own,SVM,1.20768,3.96696
+GBSG2,5,own,NeuralNet,1.20559,
+GBSG2,5,own,TabICL,1.13511,0.62755
+GBSG2,5,own,Cox,1.07390,0.59993
+GBSG2,5,own,Forest,1.14188,1.22512
+GBSG2,5,own,blend,1.14561,1.55134
+GBSG2,6,combined,L1,1.14473,1.11533
+GBSG2,6,combined,ElasticNet,1.14594,1.12066
+GBSG2,6,combined,Ridge,1.14458,1.11464
+GBSG2,6,combined,ExtraTrees,1.12767,0.59497
+GBSG2,6,combined,XGBoost,1.17578,0.91201
+GBSG2,6,combined,CatBoost,1.16015,0.95171
+GBSG2,6,combined,LightGBM,1.16647,0.86229
+GBSG2,6,combined,SVM,1.24697,0.90877
+GBSG2,6,combined,NeuralNet,1.15206,1.06559
+GBSG2,6,combined,TabICL,1.20539,0.81678
+GBSG2,6,combined,Cox,1.16705,1.20168
+GBSG2,6,combined,Forest,1.13416,1.05094
+GBSG2,6,combined,blend,1.16340,1.00713
+GBSG2,6,others only,L1,1.15526,1.10396
+GBSG2,6,others only,ElasticNet,1.15521,1.10372
+GBSG2,6,others only,Ridge,1.15611,1.10552
+GBSG2,6,others only,ExtraTrees,1.20698,0.66692
+GBSG2,6,others only,XGBoost,1.20972,0.89900
+GBSG2,6,others only,CatBoost,1.17590,0.91263
+GBSG2,6,others only,LightGBM,1.19084,0.86509
+GBSG2,6,others only,SVM,1.29488,0.94933
+GBSG2,6,others only,NeuralNet,1.16612,1.06053
+GBSG2,6,others only,TabICL,1.22752,0.80071
+GBSG2,6,others only,Cox,1.19642,1.20260
+GBSG2,6,others only,Forest,1.14811,0.99164
+GBSG2,6,others only,blend,1.18896,1.01761
+GBSG2,6,own,L1,1.07635,0.83054
+GBSG2,6,own,ElasticNet,1.09207,0.84030
+GBSG2,6,own,Ridge,1.11194,0.97652
+GBSG2,6,own,ExtraTrees,1.09849,0.71315
+GBSG2,6,own,XGBoost,1.03567,0.66723
+GBSG2,6,own,CatBoost,1.06547,1.06246
+GBSG2,6,own,LightGBM,1.01044,0.60095
+GBSG2,6,own,SVM,1.18701,0.47801
+GBSG2,6,own,NeuralNet,1.11036,0.72838
+GBSG2,6,own,TabICL,1.03759,0.61022
+GBSG2,6,own,Cox,1.18387,0.67785
+GBSG2,6,own,Forest,1.07489,1.33072
+GBSG2,6,own,blend,1.08794,0.92396
+GBSG2,7,combined,L1,1.08754,1.37185
+GBSG2,7,combined,ElasticNet,1.08760,1.37191
+GBSG2,7,combined,Ridge,1.08762,1.37193
+GBSG2,7,combined,ExtraTrees,1.14585,1.08502
+GBSG2,7,combined,XGBoost,1.13543,1.19482
+GBSG2,7,combined,CatBoost,1.13109,1.22387
+GBSG2,7,combined,LightGBM,1.12216,1.14167
+GBSG2,7,combined,SVM,1.16475,1.06686
+GBSG2,7,combined,NeuralNet,1.09487,1.26021
+GBSG2,7,combined,TabICL,1.15406,1.10766
+GBSG2,7,combined,Cox,1.15567,1.38853
+GBSG2,7,combined,Forest,1.11900,1.33215
+GBSG2,7,combined,blend,1.12313,1.31182
+GBSG2,7,others only,L1,1.07950,1.36840
+GBSG2,7,others only,ElasticNet,1.07956,1.36862
+GBSG2,7,others only,Ridge,1.07886,1.36290
+GBSG2,7,others only,ExtraTrees,1.14324,1.04344
+GBSG2,7,others only,XGBoost,1.13901,1.13561
+GBSG2,7,others only,CatBoost,1.11175,1.22880
+GBSG2,7,others only,LightGBM,1.11609,1.12183
+GBSG2,7,others only,SVM,1.16455,1.11343
+GBSG2,7,others only,NeuralNet,1.08469,1.26145
+GBSG2,7,others only,TabICL,1.14314,1.09393
+GBSG2,7,others only,Cox,1.11609,1.36664
+GBSG2,7,others only,Forest,1.10855,1.30541
+GBSG2,7,others only,blend,1.11305,1.29456
+GBSG2,7,own,L1,1.32433,2.34680
+GBSG2,7,own,ElasticNet,1.31390,2.00326
+GBSG2,7,own,Ridge,1.31804,7.42946
+GBSG2,7,own,ExtraTrees,1.31820,2.79513
+GBSG2,7,own,XGBoost,1.28678,1.23449
+GBSG2,7,own,CatBoost,1.37924,1.73054
+GBSG2,7,own,LightGBM,1.34804,0.59219
+GBSG2,7,own,SVM,1.41863,1.78743
+GBSG2,7,own,NeuralNet,1.27176,1.18561
+GBSG2,7,own,TabICL,1.58287,0.86242
+GBSG2,7,own,Cox,1.36177,0.98275
+GBSG2,7,own,Forest,1.30689,3.16718
+GBSG2,7,own,blend,1.34832,2.34125
+GBSG2,8,combined,L1,1.10365,1.23378
+GBSG2,8,combined,ElasticNet,1.10371,1.23367
+GBSG2,8,combined,Ridge,1.10373,1.23363
+GBSG2,8,combined,ExtraTrees,1.05718,1.30616
+GBSG2,8,combined,XGBoost,1.13871,1.13565
+GBSG2,8,combined,CatBoost,1.11983,1.13455
+GBSG2,8,combined,LightGBM,1.13280,1.15910
+GBSG2,8,combined,SVM,1.12177,1.00569
+GBSG2,8,combined,NeuralNet,1.09913,1.27645
+GBSG2,8,combined,TabICL,1.15674,1.03850
+GBSG2,8,combined,Cox,1.07883,1.28776
+GBSG2,8,combined,Forest,1.12089,1.29958
+GBSG2,8,combined,blend,1.11082,1.23826
+GBSG2,8,others only,L1,1.11855,1.22870
+GBSG2,8,others only,ElasticNet,1.11866,1.22867
+GBSG2,8,others only,Ridge,1.11743,1.22911
+GBSG2,8,others only,ExtraTrees,1.15971,1.22036
+GBSG2,8,others only,XGBoost,1.17816,1.12134
+GBSG2,8,others only,CatBoost,1.13626,1.18187
+GBSG2,8,others only,LightGBM,1.15308,1.13500
+GBSG2,8,others only,SVM,1.17332,1.01044
+GBSG2,8,others only,NeuralNet,1.11718,1.28058
+GBSG2,8,others only,TabICL,1.18039,1.02405
+GBSG2,8,others only,Cox,1.15273,1.30300
+GBSG2,8,others only,Forest,1.13323,1.30137
+GBSG2,8,others only,blend,1.14441,1.23973
+GBSG2,8,own,L1,0.98285,1.80568
+GBSG2,8,own,ElasticNet,0.97352,4.86444
+GBSG2,8,own,Ridge,0.96709,100.00000
+GBSG2,8,own,ExtraTrees,0.99352,0.73521
+GBSG2,8,own,XGBoost,1.04077,0.69551
+GBSG2,8,own,CatBoost,1.00622,1.03904
+GBSG2,8,own,LightGBM,1.01326,0.98899
+GBSG2,8,own,SVM,0.98391,0.69455
+GBSG2,8,own,NeuralNet,1.00178,0.67025
+GBSG2,8,own,TabICL,0.92204,0.64321
+GBSG2,8,own,Cox,0.97565,0.39783
+GBSG2,8,own,Forest,0.98272,1.92495
+GBSG2,8,own,blend,0.98616,1.49422
+GBSG2,9,combined,L1,1.04013,0.92575
+GBSG2,9,combined,ElasticNet,1.04013,0.92573
+GBSG2,9,combined,Ridge,1.04013,0.92572
+GBSG2,9,combined,ExtraTrees,1.04302,0.89423
+GBSG2,9,combined,XGBoost,1.07912,0.96301
+GBSG2,9,combined,CatBoost,1.07298,0.97779
+GBSG2,9,combined,LightGBM,1.08599,1.00411
+GBSG2,9,combined,SVM,1.14687,0.78341
+GBSG2,9,combined,NeuralNet,1.04824,0.98197
+GBSG2,9,combined,TabICL,1.10015,0.92145
+GBSG2,9,combined,Cox,1.01789,1.00223
+GBSG2,9,combined,Forest,1.08338,1.19548
+GBSG2,9,combined,blend,1.06545,1.01445
+GBSG2,9,others only,L1,1.05654,0.91557
+GBSG2,9,others only,ElasticNet,1.05654,0.91559
+GBSG2,9,others only,Ridge,1.05660,0.91455
+GBSG2,9,others only,ExtraTrees,1.12852,0.87409
+GBSG2,9,others only,XGBoost,1.12112,1.00322
+GBSG2,9,others only,CatBoost,1.10081,0.98482
+GBSG2,9,others only,LightGBM,1.10863,1.00059
+GBSG2,9,others only,SVM,1.17359,0.88950
+GBSG2,9,others only,NeuralNet,1.06390,0.98286
+GBSG2,9,others only,TabICL,1.11973,0.89539
+GBSG2,9,others only,Cox,1.08593,1.01145
+GBSG2,9,others only,Forest,1.10202,1.18506
+GBSG2,9,others only,blend,1.09676,1.02473
+GBSG2,9,own,L1,0.91733,0.87001
+GBSG2,9,own,ElasticNet,0.89939,0.70966
+GBSG2,9,own,Ridge,0.90018,0.76912
+GBSG2,9,own,ExtraTrees,0.94294,1.09583
+GBSG2,9,own,XGBoost,0.91209,0.87413
+GBSG2,9,own,CatBoost,0.91317,0.80167
+GBSG2,9,own,LightGBM,0.90950,0.54433
+GBSG2,9,own,SVM,0.88591,0.78590
+GBSG2,9,own,NeuralNet,0.90226,0.47323
+GBSG2,9,own,TabICL,0.92189,0.65891
+GBSG2,9,own,Cox,0.89728,0.57372
+GBSG2,9,own,Forest,0.97407,1.69059
+GBSG2,9,own,blend,0.91413,0.86421
+METABRIC,0,combined,L1,0.94028,0.91188
+METABRIC,0,combined,ElasticNet,0.94034,0.91180
+METABRIC,0,combined,Ridge,0.94036,0.91177
+METABRIC,0,combined,ExtraTrees,0.88817,1.21679
+METABRIC,0,combined,XGBoost,0.88813,1.04643
+METABRIC,0,combined,CatBoost,0.94011,0.99425
+METABRIC,0,combined,LightGBM,0.90892,1.04213
+METABRIC,0,combined,SVM,0.79589,1.22361
+METABRIC,0,combined,NeuralNet,0.97780,0.93636
+METABRIC,0,combined,TabICL,1.00804,0.94435
+METABRIC,0,combined,Cox,0.93912,0.95662
+METABRIC,0,combined,Forest,0.81495,1.31942
+METABRIC,0,combined,blend,0.91121,1.09314
+METABRIC,0,others only,L1,0.93095,0.90899
+METABRIC,0,others only,ElasticNet,0.93103,0.90890
+METABRIC,0,others only,Ridge,0.93105,0.90887
+METABRIC,0,others only,ExtraTrees,0.86429,1.20227
+METABRIC,0,others only,XGBoost,0.87030,1.03078
+METABRIC,0,others only,CatBoost,0.84809,1.21704
+METABRIC,0,others only,LightGBM,0.87929,1.05827
+METABRIC,0,others only,SVM,0.76603,1.21363
+METABRIC,0,others only,NeuralNet,0.92893,1.02287
+METABRIC,0,others only,TabICL,0.96422,0.98364
+METABRIC,0,others only,Cox,0.87573,0.92689
+METABRIC,0,others only,Forest,0.79668,1.29946
+METABRIC,0,others only,blend,0.87842,1.11561
+METABRIC,0,own,L1,1.06179,1.40402
+METABRIC,0,own,ElasticNet,1.08495,0.73815
+METABRIC,0,own,Ridge,1.07780,0.84400
+METABRIC,0,own,ExtraTrees,1.06418,1.44865
+METABRIC,0,own,XGBoost,1.09425,0.29462
+METABRIC,0,own,CatBoost,1.07169,1.47355
+METABRIC,0,own,LightGBM,1.11780,0.35052
+METABRIC,0,own,SVM,1.06157,1.00634
+METABRIC,0,own,NeuralNet,1.04261,
+METABRIC,0,own,TabICL,1.10456,0.71304
+METABRIC,0,own,Cox,1.07308,0.44632
+METABRIC,0,own,Forest,1.06466,1.20221
+METABRIC,0,own,blend,1.07621,1.12097
+METABRIC,1,combined,L1,0.92280,1.11838
+METABRIC,1,combined,ElasticNet,0.92285,1.11823
+METABRIC,1,combined,Ridge,0.92287,1.11817
+METABRIC,1,combined,ExtraTrees,0.87036,1.22551
+METABRIC,1,combined,XGBoost,0.87741,1.19269
+METABRIC,1,combined,CatBoost,0.85799,1.28190
+METABRIC,1,combined,LightGBM,0.87987,1.21985
+METABRIC,1,combined,SVM,0.80574,1.20662
+METABRIC,1,combined,NeuralNet,0.91870,1.20270
+METABRIC,1,combined,TabICL,0.97999,1.09201
+METABRIC,1,combined,Cox,0.90064,1.13534
+METABRIC,1,combined,Forest,0.80469,1.39995
+METABRIC,1,combined,blend,0.88596,1.27301
+METABRIC,1,others only,L1,0.92901,1.11266
+METABRIC,1,others only,ElasticNet,0.92907,1.11250
+METABRIC,1,others only,Ridge,0.92909,1.11244
+METABRIC,1,others only,ExtraTrees,0.85441,1.25969
+METABRIC,1,others only,XGBoost,0.86612,1.22876
+METABRIC,1,others only,CatBoost,0.83970,1.33171
+METABRIC,1,others only,LightGBM,0.86774,1.23083
+METABRIC,1,others only,SVM,0.77418,1.14024
+METABRIC,1,others only,NeuralNet,0.92002,1.20476
+METABRIC,1,others only,TabICL,0.95267,1.12135
+METABRIC,1,others only,Cox,0.87751,1.11991
+METABRIC,1,others only,Forest,0.78683,1.41872
+METABRIC,1,others only,blend,0.87361,1.28676
+METABRIC,1,own,L1,0.88311,
+METABRIC,1,own,ElasticNet,0.89895,4.47106
+METABRIC,1,own,Ridge,0.89351,5.06333
+METABRIC,1,own,ExtraTrees,0.92666,1.23201
+METABRIC,1,own,XGBoost,0.92140,1.52076
+METABRIC,1,own,CatBoost,0.82560,0.94864
+METABRIC,1,own,LightGBM,0.91584,0.92136
+METABRIC,1,own,SVM,0.90854,2.55306
+METABRIC,1,own,NeuralNet,0.88310,
+METABRIC,1,own,TabICL,0.90882,0.62516
+METABRIC,1,own,Cox,0.92570,1.14107
+METABRIC,1,own,Forest,0.91650,2.11737
+METABRIC,1,own,blend,0.89980,2.16196
+METABRIC,2,combined,L1,0.85888,0.75286
+METABRIC,2,combined,ElasticNet,0.85895,0.75272
+METABRIC,2,combined,Ridge,0.85897,0.75267
+METABRIC,2,combined,ExtraTrees,0.80086,0.77812
+METABRIC,2,combined,XGBoost,0.80682,0.84100
+METABRIC,2,combined,CatBoost,0.85066,0.72926
+METABRIC,2,combined,LightGBM,0.80817,0.80345
+METABRIC,2,combined,SVM,0.77705,1.05073
+METABRIC,2,combined,NeuralNet,0.87574,0.79602
+METABRIC,2,combined,TabICL,0.92398,0.71614
+METABRIC,2,combined,Cox,0.83500,0.80943
+METABRIC,2,combined,Forest,0.78759,0.87639
+METABRIC,2,combined,blend,0.83495,0.85893
+METABRIC,2,others only,L1,0.85976,0.74622
+METABRIC,2,others only,ElasticNet,0.85982,0.74610
+METABRIC,2,others only,Ridge,0.85984,0.74606
+METABRIC,2,others only,ExtraTrees,0.78686,0.79757
+METABRIC,2,others only,XGBoost,0.79763,0.83478
+METABRIC,2,others only,CatBoost,0.78194,0.90560
+METABRIC,2,others only,LightGBM,0.80027,0.79467
+METABRIC,2,others only,SVM,0.75041,1.06927
+METABRIC,2,others only,NeuralNet,0.85600,0.79362
+METABRIC,2,others only,TabICL,0.87866,0.78393
+METABRIC,2,others only,Cox,0.81510,0.79724
+METABRIC,2,others only,Forest,0.72854,0.87694
+METABRIC,2,others only,blend,0.81188,0.88465
+METABRIC,2,own,L1,0.83142,0.74413
+METABRIC,2,own,ElasticNet,0.85368,0.67691
+METABRIC,2,own,Ridge,0.86797,0.87063
+METABRIC,2,own,ExtraTrees,0.90913,1.01733
+METABRIC,2,own,XGBoost,0.86653,0.49858
+METABRIC,2,own,CatBoost,0.88155,0.81219
+METABRIC,2,own,LightGBM,0.85680,0.49027
+METABRIC,2,own,SVM,0.85980,0.96576
+METABRIC,2,own,NeuralNet,0.83449,0.48579
+METABRIC,2,own,TabICL,0.85317,0.49329
+METABRIC,2,own,Cox,0.85789,0.48870
+METABRIC,2,own,Forest,0.87409,1.21814
+METABRIC,2,own,blend,0.86176,0.76839
+METABRIC,3,combined,L1,0.91011,0.72621
+METABRIC,3,combined,ElasticNet,0.91017,0.72609
+METABRIC,3,combined,Ridge,0.91020,0.72605
+METABRIC,3,combined,ExtraTrees,0.84768,0.82960
+METABRIC,3,combined,XGBoost,0.86524,0.82916
+METABRIC,3,combined,CatBoost,0.83666,0.86898
+METABRIC,3,combined,LightGBM,0.85488,0.84605
+METABRIC,3,combined,SVM,0.78390,0.91223
+METABRIC,3,combined,NeuralNet,0.92287,0.73274
+METABRIC,3,combined,TabICL,0.95915,0.72415
+METABRIC,3,combined,Cox,0.91897,0.77463
+METABRIC,3,combined,Forest,0.83689,0.75572
+METABRIC,3,combined,blend,0.87710,0.84358
+METABRIC,3,others only,L1,0.90705,0.72092
+METABRIC,3,others only,ElasticNet,0.90711,0.72078
+METABRIC,3,others only,Ridge,0.90713,0.72074
+METABRIC,3,others only,ExtraTrees,0.83435,0.84057
+METABRIC,3,others only,XGBoost,0.85077,0.83685
+METABRIC,3,others only,CatBoost,0.82341,0.88920
+METABRIC,3,others only,LightGBM,0.85765,0.84535
+METABRIC,3,others only,SVM,0.75724,0.88002
+METABRIC,3,others only,NeuralNet,0.90038,0.75542
+METABRIC,3,others only,TabICL,0.92950,0.74144
+METABRIC,3,others only,Cox,0.85530,0.74995
+METABRIC,3,others only,Forest,0.77362,0.87597
+METABRIC,3,others only,blend,0.85528,0.85678
+METABRIC,3,own,L1,0.93453,0.81140
+METABRIC,3,own,ElasticNet,0.94235,0.81540
+METABRIC,3,own,Ridge,0.96644,0.91124
+METABRIC,3,own,ExtraTrees,0.88377,1.06563
+METABRIC,3,own,XGBoost,0.93609,0.83672
+METABRIC,3,own,CatBoost,0.92736,0.70216
+METABRIC,3,own,LightGBM,0.96445,0.48631
+METABRIC,3,own,SVM,0.94879,0.72902
+METABRIC,3,own,NeuralNet,0.96070,0.65516
+METABRIC,3,own,TabICL,0.97341,0.48503
+METABRIC,3,own,Cox,1.03469,0.44280
+METABRIC,3,own,Forest,0.90234,1.15795
+METABRIC,3,own,blend,0.94653,0.82699
+METABRIC,4,combined,L1,0.90133,0.71174
+METABRIC,4,combined,ElasticNet,0.90000,0.71691
+METABRIC,4,combined,Ridge,0.89950,0.71927
+METABRIC,4,combined,ExtraTrees,0.84512,0.95046
+METABRIC,4,combined,XGBoost,0.83841,0.82151
+METABRIC,4,combined,CatBoost,0.86422,0.76695
+METABRIC,4,combined,LightGBM,0.84587,0.83335
+METABRIC,4,combined,SVM,0.80585,1.14231
+METABRIC,4,combined,NeuralNet,0.89345,0.80117
+METABRIC,4,combined,TabICL,0.92621,0.73336
+METABRIC,4,combined,Cox,0.86795,0.73175
+METABRIC,4,combined,Forest,0.81369,0.88306
+METABRIC,4,combined,blend,0.86526,0.86005
+METABRIC,4,others only,L1,0.91695,0.70341
+METABRIC,4,others only,ElasticNet,0.91702,0.70338
+METABRIC,4,others only,Ridge,0.91705,0.70336
+METABRIC,4,others only,ExtraTrees,0.84487,0.93371
+METABRIC,4,others only,XGBoost,0.86079,0.81876
+METABRIC,4,others only,CatBoost,0.83036,0.94033
+METABRIC,4,others only,LightGBM,0.86515,0.83255
+METABRIC,4,others only,SVM,0.77968,1.03673
+METABRIC,4,others only,NeuralNet,0.91992,0.78895
+METABRIC,4,others only,TabICL,0.94676,0.73001
+METABRIC,4,others only,Cox,0.86367,0.72122
+METABRIC,4,others only,Forest,0.77116,0.97747
+METABRIC,4,others only,blend,0.86596,0.86733
+METABRIC,4,own,L1,0.94334,0.90195
+METABRIC,4,own,ElasticNet,0.99340,7.49790
+METABRIC,4,own,Ridge,0.99814,6.85113
+METABRIC,4,own,ExtraTrees,0.98572,0.77569
+METABRIC,4,own,XGBoost,0.96237,0.17853
+METABRIC,4,own,CatBoost,0.87276,0.71362
+METABRIC,4,own,LightGBM,0.94449,0.23930
+METABRIC,4,own,SVM,0.99934,40.00000
+METABRIC,4,own,NeuralNet,0.99985,
+METABRIC,4,own,TabICL,0.95181,0.68956
+METABRIC,4,own,Cox,0.88257,0.24645
+METABRIC,4,own,Forest,1.00469,0.87424
+METABRIC,4,own,blend,0.95950,0.91053
+METABRIC,5,combined,L1,0.89525,0.56772
+METABRIC,5,combined,ElasticNet,0.89532,0.56765
+METABRIC,5,combined,Ridge,0.89534,0.56763
+METABRIC,5,combined,ExtraTrees,0.82108,0.62031
+METABRIC,5,combined,XGBoost,0.82029,0.62529
+METABRIC,5,combined,CatBoost,0.85000,0.63448
+METABRIC,5,combined,LightGBM,0.81865,0.59933
+METABRIC,5,combined,SVM,0.77329,0.62899
+METABRIC,5,combined,NeuralNet,0.88864,0.63456
+METABRIC,5,combined,TabICL,0.92278,0.58067
+METABRIC,5,combined,Cox,0.84070,0.57631
+METABRIC,5,combined,Forest,0.80166,0.63200
+METABRIC,5,combined,blend,0.84957,0.65580
+METABRIC,5,others only,L1,0.90613,0.56355
+METABRIC,5,others only,ElasticNet,0.90620,0.56348
+METABRIC,5,others only,Ridge,0.90622,0.56345
+METABRIC,5,others only,ExtraTrees,0.82491,0.60534
+METABRIC,5,others only,XGBoost,0.83668,0.60620
+METABRIC,5,others only,CatBoost,0.81633,0.66383
+METABRIC,5,others only,LightGBM,0.83847,0.58153
+METABRIC,5,others only,SVM,0.76011,0.60149
+METABRIC,5,others only,NeuralNet,0.90198,0.62434
+METABRIC,5,others only,TabICL,0.93228,0.58407
+METABRIC,5,others only,Cox,0.85593,0.57485
+METABRIC,5,others only,Forest,0.76164,0.59764
+METABRIC,5,others only,blend,0.85023,0.64524
+METABRIC,5,own,L1,0.82742,
+METABRIC,5,own,ElasticNet,0.81926,
+METABRIC,5,own,Ridge,0.83590,100.00000
+METABRIC,5,own,ExtraTrees,0.83700,
+METABRIC,5,own,XGBoost,0.82946,0.45510
+METABRIC,5,own,CatBoost,0.82126,0.65350
+METABRIC,5,own,LightGBM,0.83340,0.52172
+METABRIC,5,own,SVM,0.83450,5.19981
+METABRIC,5,own,NeuralNet,0.83699,
+METABRIC,5,own,TabICL,0.78590,0.71024
+METABRIC,5,own,Cox,0.78496,0.29201
+METABRIC,5,own,Forest,0.84965,1.34049
+METABRIC,5,own,blend,0.82419,1.54187
+METABRIC,6,combined,L1,0.88458,0.96533
+METABRIC,6,combined,ElasticNet,0.88464,0.96517
+METABRIC,6,combined,Ridge,0.88178,0.97123
+METABRIC,6,combined,ExtraTrees,0.81415,1.34513
+METABRIC,6,combined,XGBoost,0.83720,1.14990
+METABRIC,6,combined,CatBoost,0.85880,1.10132
+METABRIC,6,combined,LightGBM,0.83076,1.19048
+METABRIC,6,combined,SVM,0.77661,1.55935
+METABRIC,6,combined,NeuralNet,0.88507,1.08954
+METABRIC,6,combined,TabICL,0.91344,1.05017
+METABRIC,6,combined,Cox,0.88659,1.02548
+METABRIC,6,combined,Forest,0.76217,1.43539
+METABRIC,6,combined,blend,0.84877,1.19930
+METABRIC,6,others only,L1,0.88374,0.96413
+METABRIC,6,others only,ElasticNet,0.88379,0.96399
+METABRIC,6,others only,Ridge,0.88381,0.96395
+METABRIC,6,others only,ExtraTrees,0.80966,1.35136
+METABRIC,6,others only,XGBoost,0.82333,1.16555
+METABRIC,6,others only,CatBoost,0.79893,1.34597
+METABRIC,6,others only,LightGBM,0.82544,1.19656
+METABRIC,6,others only,SVM,0.75193,1.50086
+METABRIC,6,others only,NeuralNet,0.88066,1.08689
+METABRIC,6,others only,TabICL,0.89588,1.07006
+METABRIC,6,others only,Cox,0.83096,0.99495
+METABRIC,6,others only,Forest,0.74961,1.44785
+METABRIC,6,others only,blend,0.83181,1.22015
+METABRIC,6,own,L1,1.01622,0.28701
+METABRIC,6,own,ElasticNet,1.00063,0.45492
+METABRIC,6,own,Ridge,1.01939,0.25387
+METABRIC,6,own,ExtraTrees,0.96489,0.96607
+METABRIC,6,own,XGBoost,1.04675,1.02499
+METABRIC,6,own,CatBoost,0.92171,1.08244
+METABRIC,6,own,LightGBM,0.97854,0.52494
+METABRIC,6,own,SVM,0.97609,64.00000
+METABRIC,6,own,NeuralNet,0.95809,0.71404
+METABRIC,6,own,TabICL,0.98798,0.54194
+METABRIC,6,own,Cox,1.05311,0.02304
+METABRIC,6,own,Forest,0.98016,1.22276
+METABRIC,6,own,blend,0.99065,0.76782
+METABRIC,7,combined,L1,0.95307,0.87515
+METABRIC,7,combined,ElasticNet,0.95040,0.87749
+METABRIC,7,combined,Ridge,0.94923,0.87823
+METABRIC,7,combined,ExtraTrees,0.87702,1.06252
+METABRIC,7,combined,XGBoost,0.88743,0.96359
+METABRIC,7,combined,CatBoost,0.86975,1.04904
+METABRIC,7,combined,LightGBM,0.88728,0.98399
+METABRIC,7,combined,SVM,0.81777,0.86088
+METABRIC,7,combined,NeuralNet,0.93406,0.90660
+METABRIC,7,combined,TabICL,0.99762,0.87678
+METABRIC,7,combined,Cox,0.90279,0.91971
+METABRIC,7,combined,Forest,0.85583,0.92709
+METABRIC,7,combined,blend,0.90425,1.01033
+METABRIC,7,others only,L1,0.95460,0.87429
+METABRIC,7,others only,ElasticNet,0.95467,0.87415
+METABRIC,7,others only,Ridge,0.95469,0.87411
+METABRIC,7,others only,ExtraTrees,0.86815,1.06203
+METABRIC,7,others only,XGBoost,0.88946,0.98272
+METABRIC,7,others only,CatBoost,0.85478,1.08192
+METABRIC,7,others only,LightGBM,0.89658,0.98594
+METABRIC,7,others only,SVM,0.77828,0.86924
+METABRIC,7,others only,NeuralNet,0.93671,0.91415
+METABRIC,7,others only,TabICL,0.97492,0.91887
+METABRIC,7,others only,Cox,0.89955,0.91971
+METABRIC,7,others only,Forest,0.79898,1.14759
+METABRIC,7,others only,blend,0.89250,1.03695
+METABRIC,7,own,L1,0.82220,0.57269
+METABRIC,7,own,ElasticNet,0.84639,0.76430
+METABRIC,7,own,Ridge,0.85088,0.87855
+METABRIC,7,own,ExtraTrees,0.90955,1.12178
+METABRIC,7,own,XGBoost,0.90386,0.95522
+METABRIC,7,own,CatBoost,0.87269,0.86939
+METABRIC,7,own,LightGBM,0.96587,0.52006
+METABRIC,7,own,SVM,0.89487,0.94772
+METABRIC,7,own,NeuralNet,0.85845,0.62032
+METABRIC,7,own,TabICL,0.88512,0.66320
+METABRIC,7,own,Cox,0.80654,0.42630
+METABRIC,7,own,Forest,0.92074,2.67421
+METABRIC,7,own,blend,0.87603,0.95884
+METABRIC,8,combined,L1,0.93365,1.03595
+METABRIC,8,combined,ElasticNet,0.93373,1.03583
+METABRIC,8,combined,Ridge,0.93376,1.03579
+METABRIC,8,combined,ExtraTrees,0.87551,1.17101
+METABRIC,8,combined,XGBoost,0.89176,1.10254
+METABRIC,8,combined,CatBoost,0.95289,1.00755
+METABRIC,8,combined,LightGBM,0.92215,1.09661
+METABRIC,8,combined,SVM,0.81968,1.56375
+METABRIC,8,combined,NeuralNet,0.94924,1.12997
+METABRIC,8,combined,TabICL,1.06697,0.94832
+METABRIC,8,combined,Cox,1.02050,1.13022
+METABRIC,8,combined,Forest,0.81154,1.22873
+METABRIC,8,combined,blend,0.92072,1.19659
+METABRIC,8,others only,L1,0.91617,1.03292
+METABRIC,8,others only,ElasticNet,0.91626,1.03282
+METABRIC,8,others only,Ridge,0.91629,1.03279
+METABRIC,8,others only,ExtraTrees,0.85402,1.17042
+METABRIC,8,others only,XGBoost,0.85975,1.11814
+METABRIC,8,others only,CatBoost,0.84250,1.18426
+METABRIC,8,others only,LightGBM,0.87040,1.12371
+METABRIC,8,others only,SVM,0.78666,1.40321
+METABRIC,8,others only,NeuralNet,0.92614,1.15103
+METABRIC,8,others only,TabICL,0.96303,1.04835
+METABRIC,8,others only,Cox,0.86589,1.06132
+METABRIC,8,others only,Forest,0.77996,1.20677
+METABRIC,8,others only,blend,0.87143,1.21545
+METABRIC,8,own,L1,1.73063,1.33997
+METABRIC,8,own,ElasticNet,1.73976,1.11782
+METABRIC,8,own,Ridge,1.67499,60.00000
+METABRIC,8,own,ExtraTrees,1.77504,0.58801
+METABRIC,8,own,XGBoost,1.68825,
+METABRIC,8,own,CatBoost,1.52749,1.74417
+METABRIC,8,own,LightGBM,1.62258,0.59128
+METABRIC,8,own,SVM,1.68261,56.00000
+METABRIC,8,own,NeuralNet,1.68205,
+METABRIC,8,own,TabICL,1.49572,0.56524
+METABRIC,8,own,Cox,1.75056,0.01533
+METABRIC,8,own,Forest,1.68462,1.65652
+METABRIC,8,own,blend,1.66700,1.44711
+METABRIC,9,combined,L1,0.88737,0.74440
+METABRIC,9,combined,ElasticNet,0.88740,0.74435
+METABRIC,9,combined,Ridge,0.88741,0.74434
+METABRIC,9,combined,ExtraTrees,0.83577,0.84534
+METABRIC,9,combined,XGBoost,0.84860,0.87387
+METABRIC,9,combined,CatBoost,0.83234,0.95288
+METABRIC,9,combined,LightGBM,0.85172,0.86297
+METABRIC,9,combined,SVM,0.78191,1.11428
+METABRIC,9,combined,NeuralNet,0.88566,0.78436
+METABRIC,9,combined,TabICL,0.94338,0.73086
+METABRIC,9,combined,Cox,0.85277,0.77038
+METABRIC,9,combined,Forest,0.78268,0.98012
+METABRIC,9,combined,blend,0.85412,0.88275
+METABRIC,9,others only,L1,0.88343,0.75997
+METABRIC,9,others only,ElasticNet,0.88348,0.75988
+METABRIC,9,others only,Ridge,0.88350,0.75984
+METABRIC,9,others only,ExtraTrees,0.82671,0.89740
+METABRIC,9,others only,XGBoost,0.83568,0.89101
+METABRIC,9,others only,CatBoost,0.81071,0.99911
+METABRIC,9,others only,LightGBM,0.83883,0.88844
+METABRIC,9,others only,SVM,0.75138,1.13120
+METABRIC,9,others only,NeuralNet,0.87925,0.80884
+METABRIC,9,others only,TabICL,0.90639,0.75607
+METABRIC,9,others only,Cox,0.83585,0.77895
+METABRIC,9,others only,Forest,0.76527,1.03063
+METABRIC,9,others only,blend,0.83903,0.91243
+METABRIC,9,own,L1,0.85543,0.30625
+METABRIC,9,own,ElasticNet,0.86359,0.41873
+METABRIC,9,own,Ridge,0.86875,0.51715
+METABRIC,9,own,ExtraTrees,0.86373,0.48079
+METABRIC,9,own,XGBoost,0.91781,0.41739
+METABRIC,9,own,CatBoost,0.88740,0.57640
+METABRIC,9,own,LightGBM,0.89791,0.49587
+METABRIC,9,own,SVM,0.77761,0.42173
+METABRIC,9,own,NeuralNet,0.82614,0.43053
+METABRIC,9,own,TabICL,0.87701,0.37466
+METABRIC,9,own,Cox,0.91015,0.27284
+METABRIC,9,own,Forest,0.91201,0.83596
+METABRIC,9,own,blend,0.86970,0.54313
+Rotterdam,0,combined,L1,1.03398,1.03626
+Rotterdam,0,combined,ElasticNet,1.03388,1.03630
+Rotterdam,0,combined,Ridge,1.03385,1.03632
+Rotterdam,0,combined,ExtraTrees,1.03712,1.18391
+Rotterdam,0,combined,XGBoost,1.05031,1.01102
+Rotterdam,0,combined,CatBoost,1.05428,1.18359
+Rotterdam,0,combined,LightGBM,1.05378,1.03948
+Rotterdam,0,combined,SVM,1.09031,0.89575
+Rotterdam,0,combined,NeuralNet,1.03745,1.13152
+Rotterdam,0,combined,TabICL,1.06953,0.99689
+Rotterdam,0,combined,Cox,0.99145,1.02054
+Rotterdam,0,combined,Forest,1.09698,1.43203
+Rotterdam,0,combined,blend,1.04788,1.14335
+Rotterdam,0,others only,L1,1.04109,1.03802
+Rotterdam,0,others only,ElasticNet,1.04098,1.03807
+Rotterdam,0,others only,Ridge,1.04094,1.03809
+Rotterdam,0,others only,ExtraTrees,1.05008,1.21152
+Rotterdam,0,others only,XGBoost,1.05799,0.97729
+Rotterdam,0,others only,CatBoost,1.09043,1.27494
+Rotterdam,0,others only,LightGBM,1.06015,1.00847
+Rotterdam,0,others only,SVM,1.12168,0.91979
+Rotterdam,0,others only,NeuralNet,1.05148,1.12265
+Rotterdam,0,others only,TabICL,1.07307,1.01125
+Rotterdam,0,others only,Cox,1.02308,1.05045
+Rotterdam,0,others only,Forest,1.10919,1.43454
+Rotterdam,0,others only,blend,1.06259,1.16412
+Rotterdam,0,own,L1,0.97918,0.87506
+Rotterdam,0,own,ElasticNet,0.96845,0.82260
+Rotterdam,0,own,Ridge,0.95220,0.84098
+Rotterdam,0,own,ExtraTrees,0.98214,1.43919
+Rotterdam,0,own,XGBoost,0.94939,0.60541
+Rotterdam,0,own,CatBoost,0.97669,0.95485
+Rotterdam,0,own,LightGBM,0.96303,1.00731
+Rotterdam,0,own,SVM,1.01189,2.12032
+Rotterdam,0,own,NeuralNet,0.97805,0.78192
+Rotterdam,0,own,TabICL,0.95762,0.71956
+Rotterdam,0,own,Cox,0.90448,0.43258
+Rotterdam,0,own,Forest,0.99240,1.83360
+Rotterdam,0,own,blend,0.96727,1.03581
+Rotterdam,1,combined,L1,1.01267,1.10690
+Rotterdam,1,combined,ElasticNet,1.01901,1.15814
+Rotterdam,1,combined,Ridge,1.01259,1.10732
+Rotterdam,1,combined,ExtraTrees,1.03240,1.29687
+Rotterdam,1,combined,XGBoost,1.01985,1.10330
+Rotterdam,1,combined,CatBoost,1.06134,1.37371
+Rotterdam,1,combined,LightGBM,1.08314,1.31181
+Rotterdam,1,combined,SVM,1.07335,0.96016
+Rotterdam,1,combined,NeuralNet,1.02782,1.24649
+Rotterdam,1,combined,TabICL,1.04844,1.07766
+Rotterdam,1,combined,Cox,0.99696,1.16525
+Rotterdam,1,combined,Forest,1.08556,1.58444
+Rotterdam,1,combined,blend,1.03863,1.26993
+Rotterdam,1,others only,L1,1.01046,1.11806
+Rotterdam,1,others only,ElasticNet,1.01040,1.11851
+Rotterdam,1,others only,Ridge,1.01038,1.11865
+Rotterdam,1,others only,ExtraTrees,1.02019,1.33017
+Rotterdam,1,others only,XGBoost,1.02257,1.10505
+Rotterdam,1,others only,CatBoost,1.05776,1.40514
+Rotterdam,1,others only,LightGBM,1.02905,1.07695
+Rotterdam,1,others only,SVM,1.07868,1.00101
+Rotterdam,1,others only,NeuralNet,1.02506,1.26604
+Rotterdam,1,others only,TabICL,1.03848,1.08707
+Rotterdam,1,others only,Cox,0.99734,1.17367
+Rotterdam,1,others only,Forest,1.08448,1.64516
+Rotterdam,1,others only,blend,1.03140,1.27159
+Rotterdam,1,own,L1,0.98594,1.16578
+Rotterdam,1,own,ElasticNet,0.98205,1.11610
+Rotterdam,1,own,Ridge,0.99188,1.12217
+Rotterdam,1,own,ExtraTrees,1.03160,0.69158
+Rotterdam,1,own,XGBoost,1.02005,1.04571
+Rotterdam,1,own,CatBoost,0.98805,1.03309
+Rotterdam,1,own,LightGBM,0.99675,0.82516
+Rotterdam,1,own,SVM,1.04426,0.63877
+Rotterdam,1,own,NeuralNet,0.99809,0.84428
+Rotterdam,1,own,TabICL,0.99678,0.67387
+Rotterdam,1,own,Cox,0.92971,0.67866
+Rotterdam,1,own,Forest,1.00458,1.76054
+Rotterdam,1,own,blend,0.99671,1.04551
+Rotterdam,2,combined,L1,1.02679,1.16318
+Rotterdam,2,combined,ElasticNet,1.02675,1.16333
+Rotterdam,2,combined,Ridge,1.02673,1.16337
+Rotterdam,2,combined,ExtraTrees,1.02747,1.29820
+Rotterdam,2,combined,XGBoost,1.04279,1.21786
+Rotterdam,2,combined,CatBoost,1.02343,1.25995
+Rotterdam,2,combined,LightGBM,1.05454,1.22844
+Rotterdam,2,combined,SVM,1.07228,1.08786
+Rotterdam,2,combined,NeuralNet,1.03805,1.24981
+Rotterdam,2,combined,TabICL,1.05926,1.13940
+Rotterdam,2,combined,Cox,0.98279,1.22447
+Rotterdam,2,combined,Forest,1.08448,1.62879
+Rotterdam,2,combined,blend,1.03815,1.30615
+Rotterdam,2,others only,L1,1.04362,1.15094
+Rotterdam,2,others only,ElasticNet,1.04358,1.15095
+Rotterdam,2,others only,Ridge,1.04356,1.15095
+Rotterdam,2,others only,ExtraTrees,1.04628,1.39071
+Rotterdam,2,others only,XGBoost,1.06939,1.19999
+Rotterdam,2,others only,CatBoost,1.09808,1.53738
+Rotterdam,2,others only,LightGBM,1.07693,1.25274
+Rotterdam,2,others only,SVM,1.10632,1.13735
+Rotterdam,2,others only,NeuralNet,1.05669,1.24041
+Rotterdam,2,others only,TabICL,1.08080,1.12457
+Rotterdam,2,others only,Cox,1.02411,1.23004
+Rotterdam,2,others only,Forest,1.11577,1.66836
+Rotterdam,2,others only,blend,1.06638,1.33189
+Rotterdam,2,own,L1,0.89537,1.26892
+Rotterdam,2,own,ElasticNet,0.91256,1.25835
+Rotterdam,2,own,Ridge,0.94194,0.83930
+Rotterdam,2,own,ExtraTrees,0.87078,1.58601
+Rotterdam,2,own,XGBoost,0.87217,0.54581
+Rotterdam,2,own,CatBoost,0.91737,1.02272
+Rotterdam,2,own,LightGBM,0.93169,0.54036
+Rotterdam,2,own,SVM,0.92097,0.95514
+Rotterdam,2,own,NeuralNet,0.94192,0.96646
+Rotterdam,2,own,TabICL,0.92725,0.69318
+Rotterdam,2,own,Cox,0.96737,0.58228
+Rotterdam,2,own,Forest,0.86527,1.62219
+Rotterdam,2,own,blend,0.91269,1.10342
+Rotterdam,3,combined,L1,1.08518,1.07733
+Rotterdam,3,combined,ElasticNet,1.08224,1.07438
+Rotterdam,3,combined,Ridge,1.07689,1.06376
+Rotterdam,3,combined,ExtraTrees,1.10034,1.23330
+Rotterdam,3,combined,XGBoost,1.09420,1.07127
+Rotterdam,3,combined,CatBoost,1.12163,1.34855
+Rotterdam,3,combined,LightGBM,1.09108,1.08818
+Rotterdam,3,combined,SVM,1.11880,1.05515
+Rotterdam,3,combined,NeuralNet,1.08212,1.17852
+Rotterdam,3,combined,TabICL,1.12213,1.01956
+Rotterdam,3,combined,Cox,1.12241,1.15394
+Rotterdam,3,combined,Forest,1.13885,1.49055
+Rotterdam,3,combined,blend,1.10263,1.21348
+Rotterdam,3,others only,L1,1.06308,1.02985
+Rotterdam,3,others only,ElasticNet,1.06301,1.03011
+Rotterdam,3,others only,Ridge,1.06299,1.03019
+Rotterdam,3,others only,ExtraTrees,1.06631,1.30768
+Rotterdam,3,others only,XGBoost,1.08215,1.04326
+Rotterdam,3,others only,CatBoost,1.11375,1.32599
+Rotterdam,3,others only,LightGBM,1.09150,1.03610
+Rotterdam,3,others only,SVM,1.13530,1.00558
+Rotterdam,3,others only,NeuralNet,1.07601,1.14742
+Rotterdam,3,others only,TabICL,1.10272,1.00054
+Rotterdam,3,others only,Cox,1.04295,1.08645
+Rotterdam,3,others only,Forest,1.13203,1.52037
+Rotterdam,3,others only,blend,1.08526,1.19541
+Rotterdam,3,own,L1,1.15685,
+Rotterdam,3,own,ElasticNet,1.23655,
+Rotterdam,3,own,Ridge,1.24408,28.00000
+Rotterdam,3,own,ExtraTrees,1.23718,1.77759
+Rotterdam,3,own,XGBoost,1.26399,1.26843
+Rotterdam,3,own,CatBoost,1.12222,1.10008
+Rotterdam,3,own,LightGBM,1.25552,0.79777
+Rotterdam,3,own,SVM,1.22806,3.57590
+Rotterdam,3,own,NeuralNet,1.24263,
+Rotterdam,3,own,TabICL,1.24968,0.91908
+Rotterdam,3,own,Cox,1.25570,0.64098
+Rotterdam,3,own,Forest,1.23807,2.04500
+Rotterdam,3,own,blend,1.22608,2.30491
+Rotterdam,4,combined,L1,1.06416,0.82209
+Rotterdam,4,combined,ElasticNet,1.06601,0.87983
+Rotterdam,4,combined,Ridge,1.06404,0.82249
+Rotterdam,4,combined,ExtraTrees,1.07931,0.93326
+Rotterdam,4,combined,XGBoost,1.09007,0.82858
+Rotterdam,4,combined,CatBoost,1.08327,0.90396
+Rotterdam,4,combined,LightGBM,1.09683,0.82489
+Rotterdam,4,combined,SVM,1.09695,0.70968
+Rotterdam,4,combined,NeuralNet,1.07075,0.92251
+Rotterdam,4,combined,TabICL,1.11344,0.79954
+Rotterdam,4,combined,Cox,1.08776,0.86450
+Rotterdam,4,combined,Forest,1.13335,1.15566
+Rotterdam,4,combined,blend,1.08679,0.91581
+Rotterdam,4,others only,L1,1.05335,0.83708
+Rotterdam,4,others only,ElasticNet,1.05325,0.83780
+Rotterdam,4,others only,Ridge,1.05322,0.83802
+Rotterdam,4,others only,ExtraTrees,1.06220,0.95745
+Rotterdam,4,others only,XGBoost,1.07872,0.82513
+Rotterdam,4,others only,CatBoost,1.10204,1.06653
+Rotterdam,4,others only,LightGBM,1.08613,0.83379
+Rotterdam,4,others only,SVM,1.12281,0.73417
+Rotterdam,4,others only,NeuralNet,1.05963,0.95627
+Rotterdam,4,others only,TabICL,1.08818,0.81374
+Rotterdam,4,others only,Cox,1.03569,0.86935
+Rotterdam,4,others only,Forest,1.12762,1.24095
+Rotterdam,4,others only,blend,1.07618,0.95284
+Rotterdam,4,own,L1,1.19750,0.80179
+Rotterdam,4,own,ElasticNet,1.24381,0.69272
+Rotterdam,4,own,Ridge,1.20677,0.85176
+Rotterdam,4,own,ExtraTrees,1.22172,0.74028
+Rotterdam,4,own,XGBoost,1.14034,0.87089
+Rotterdam,4,own,CatBoost,1.20494,0.67590
+Rotterdam,4,own,LightGBM,1.19749,0.61781
+Rotterdam,4,own,SVM,1.09396,0.83018
+Rotterdam,4,own,NeuralNet,1.32289,0.44246
+Rotterdam,4,own,TabICL,1.33038,0.42416
+Rotterdam,4,own,Cox,1.38569,0.35259
+Rotterdam,4,own,Forest,1.15457,1.14780
+Rotterdam,4,own,blend,1.21981,0.75357
+Rotterdam,5,combined,L1,1.11068,1.14759
+Rotterdam,5,combined,ElasticNet,1.10856,1.14534
+Rotterdam,5,combined,Ridge,1.10591,1.14577
+Rotterdam,5,combined,ExtraTrees,1.13135,1.29108
+Rotterdam,5,combined,XGBoost,1.18943,1.37011
+Rotterdam,5,combined,CatBoost,1.15921,1.41583
+Rotterdam,5,combined,LightGBM,1.13826,1.18253
+Rotterdam,5,combined,SVM,1.19313,1.26077
+Rotterdam,5,combined,NeuralNet,1.10514,1.16954
+Rotterdam,5,combined,TabICL,1.17204,1.14708
+Rotterdam,5,combined,Cox,1.10465,1.22636
+Rotterdam,5,combined,Forest,1.16003,1.47425
+Rotterdam,5,combined,blend,1.13895,1.31397
+Rotterdam,5,others only,L1,1.08609,1.16823
+Rotterdam,5,others only,ElasticNet,1.08596,1.16800
+Rotterdam,5,others only,Ridge,1.08592,1.16791
+Rotterdam,5,others only,ExtraTrees,1.08739,1.22571
+Rotterdam,5,others only,XGBoost,1.12263,1.16392
+Rotterdam,5,others only,CatBoost,1.14120,1.43929
+Rotterdam,5,others only,LightGBM,1.12390,1.17375
+Rotterdam,5,others only,SVM,1.17302,1.16882
+Rotterdam,5,others only,NeuralNet,1.09090,1.20097
+Rotterdam,5,others only,TabICL,1.13349,1.16931
+Rotterdam,5,others only,Cox,1.06763,1.25011
+Rotterdam,5,others only,Forest,1.15507,1.50756
+Rotterdam,5,others only,blend,1.11186,1.31691
+Rotterdam,5,own,L1,1.12082,0.90136
+Rotterdam,5,own,ElasticNet,1.12212,0.66725
+Rotterdam,5,own,Ridge,1.12209,0.80224
+Rotterdam,5,own,ExtraTrees,1.09957,0.96871
+Rotterdam,5,own,XGBoost,1.10807,0.88779
+Rotterdam,5,own,CatBoost,1.09914,0.80633
+Rotterdam,5,own,LightGBM,1.07692,0.63527
+Rotterdam,5,own,SVM,1.05625,0.38836
+Rotterdam,5,own,NeuralNet,1.13617,0.53754
+Rotterdam,5,own,TabICL,1.12568,0.45308
+Rotterdam,5,own,Cox,1.10129,0.30818
+Rotterdam,5,own,Forest,1.11231,1.30558
+Rotterdam,5,own,blend,1.10628,0.75270
+Rotterdam,6,combined,L1,1.01352,1.23417
+Rotterdam,6,combined,ElasticNet,1.01349,1.23428
+Rotterdam,6,combined,Ridge,1.01348,1.23430
+Rotterdam,6,combined,ExtraTrees,1.02051,1.43902
+Rotterdam,6,combined,XGBoost,1.01968,1.15398
+Rotterdam,6,combined,CatBoost,1.05850,1.46891
+Rotterdam,6,combined,LightGBM,1.02963,1.17626
+Rotterdam,6,combined,SVM,1.10010,0.93429
+Rotterdam,6,combined,NeuralNet,1.03240,1.35607
+Rotterdam,6,combined,TabICL,1.05561,1.19854
+Rotterdam,6,combined,Cox,0.99826,1.28639
+Rotterdam,6,combined,Forest,1.07152,1.63241
+Rotterdam,6,combined,blend,1.03479,1.35904
+Rotterdam,6,others only,L1,1.02362,1.20600
+Rotterdam,6,others only,ElasticNet,1.02358,1.20624
+Rotterdam,6,others only,Ridge,1.02356,1.20630
+Rotterdam,6,others only,ExtraTrees,1.03831,1.43283
+Rotterdam,6,others only,XGBoost,1.03169,1.10403
+Rotterdam,6,others only,CatBoost,1.07155,1.43813
+Rotterdam,6,others only,LightGBM,1.03966,1.11499
+Rotterdam,6,others only,SVM,1.10125,0.94257
+Rotterdam,6,others only,NeuralNet,1.03978,1.32072
+Rotterdam,6,others only,TabICL,1.05339,1.14619
+Rotterdam,6,others only,Cox,1.00783,1.25746
+Rotterdam,6,others only,Forest,1.09075,1.64074
+Rotterdam,6,others only,blend,1.04470,1.33113
+Rotterdam,6,own,L1,0.99298,0.68870
+Rotterdam,6,own,ElasticNet,0.99918,0.97598
+Rotterdam,6,own,Ridge,1.00028,1.09200
+Rotterdam,6,own,ExtraTrees,1.03757,1.33363
+Rotterdam,6,own,XGBoost,1.03105,0.54530
+Rotterdam,6,own,CatBoost,0.98909,1.43123
+Rotterdam,6,own,LightGBM,0.96298,0.91132
+Rotterdam,6,own,SVM,1.03313,40.00000
+Rotterdam,6,own,NeuralNet,1.02204,1.01747
+Rotterdam,6,own,TabICL,1.01571,0.67548
+Rotterdam,6,own,Cox,0.97820,0.38616
+Rotterdam,6,own,Forest,1.01013,2.28529
+Rotterdam,6,own,blend,1.00554,1.31029
+Rotterdam,7,combined,L1,1.00950,0.98152
+Rotterdam,7,combined,ElasticNet,1.00943,0.98150
+Rotterdam,7,combined,Ridge,1.00941,0.98149
+Rotterdam,7,combined,ExtraTrees,1.01652,1.14878
+Rotterdam,7,combined,XGBoost,1.01141,1.03983
+Rotterdam,7,combined,CatBoost,1.02661,1.14642
+Rotterdam,7,combined,LightGBM,1.01681,1.07593
+Rotterdam,7,combined,SVM,1.04134,0.78605
+Rotterdam,7,combined,NeuralNet,1.02221,1.09914
+Rotterdam,7,combined,TabICL,1.05124,0.97402
+Rotterdam,7,combined,Cox,0.97561,0.97712
+Rotterdam,7,combined,Forest,1.06195,1.43396
+Rotterdam,7,combined,blend,1.02054,1.10181
+Rotterdam,7,others only,L1,1.01644,0.96957
+Rotterdam,7,others only,ElasticNet,1.01636,0.96974
+Rotterdam,7,others only,Ridge,1.01634,0.96980
+Rotterdam,7,others only,ExtraTrees,1.03514,1.20928
+Rotterdam,7,others only,XGBoost,1.02823,1.00217
+Rotterdam,7,others only,CatBoost,1.05875,1.27740
+Rotterdam,7,others only,LightGBM,1.03844,1.04781
+Rotterdam,7,others only,SVM,1.07957,0.88213
+Rotterdam,7,others only,NeuralNet,1.03061,1.08311
+Rotterdam,7,others only,TabICL,1.04791,0.94191
+Rotterdam,7,others only,Cox,0.99829,0.98833
+Rotterdam,7,others only,Forest,1.08550,1.50420
+Rotterdam,7,others only,blend,1.03703,1.12356
+Rotterdam,7,own,L1,0.97161,0.95433
+Rotterdam,7,own,ElasticNet,0.96329,0.82766
+Rotterdam,7,own,Ridge,0.97206,1.00580
+Rotterdam,7,own,ExtraTrees,0.91599,0.59556
+Rotterdam,7,own,XGBoost,0.92967,0.58824
+Rotterdam,7,own,CatBoost,0.89382,0.79413
+Rotterdam,7,own,LightGBM,0.87654,0.55813
+Rotterdam,7,own,SVM,0.91420,0.57370
+Rotterdam,7,own,NeuralNet,0.96088,0.54010
+Rotterdam,7,own,TabICL,0.91259,0.59865
+Rotterdam,7,own,Cox,0.90767,0.33238
+Rotterdam,7,own,Forest,0.95621,1.73205
+Rotterdam,7,own,blend,0.93016,0.82904
+Rotterdam,8,combined,L1,1.03430,0.87787
+Rotterdam,8,combined,ElasticNet,1.03423,0.87844
+Rotterdam,8,combined,Ridge,1.03421,0.87861
+Rotterdam,8,combined,ExtraTrees,1.03416,1.10341
+Rotterdam,8,combined,XGBoost,1.04722,0.93266
+Rotterdam,8,combined,CatBoost,1.07783,1.19297
+Rotterdam,8,combined,LightGBM,1.04818,0.91932
+Rotterdam,8,combined,SVM,1.08845,0.78085
+Rotterdam,8,combined,NeuralNet,1.04318,1.05343
+Rotterdam,8,combined,TabICL,1.07036,0.87759
+Rotterdam,8,combined,Cox,1.01103,0.89088
+Rotterdam,8,combined,Forest,1.09245,1.34800
+Rotterdam,8,combined,blend,1.05075,1.02073
+Rotterdam,8,others only,L1,1.03890,0.86683
+Rotterdam,8,others only,ElasticNet,1.03883,0.86750
+Rotterdam,8,others only,Ridge,1.03880,0.86770
+Rotterdam,8,others only,ExtraTrees,1.03626,1.16974
+Rotterdam,8,others only,XGBoost,1.05582,0.88912
+Rotterdam,8,others only,CatBoost,1.08731,1.17488
+Rotterdam,8,others only,LightGBM,1.05698,0.88513
+Rotterdam,8,others only,SVM,1.09806,0.82364
+Rotterdam,8,others only,NeuralNet,1.05244,1.03473
+Rotterdam,8,others only,TabICL,1.06431,0.86119
+Rotterdam,8,others only,Cox,1.02006,0.89383
+Rotterdam,8,others only,Forest,1.11120,1.38178
+Rotterdam,8,others only,blend,1.05760,1.02148
+Rotterdam,8,own,L1,0.97858,1.40536
+Rotterdam,8,own,ElasticNet,0.98541,1.29169
+Rotterdam,8,own,Ridge,0.99650,1.11352
+Rotterdam,8,own,ExtraTrees,0.98853,1.57698
+Rotterdam,8,own,XGBoost,1.01262,1.01108
+Rotterdam,8,own,CatBoost,0.98751,1.37708
+Rotterdam,8,own,LightGBM,1.00544,0.86859
+Rotterdam,8,own,SVM,0.97539,1.27411
+Rotterdam,8,own,NeuralNet,0.94105,
+Rotterdam,8,own,TabICL,1.01542,0.97044
+Rotterdam,8,own,Cox,1.00563,0.62285
+Rotterdam,8,own,Forest,0.98010,1.71582
+Rotterdam,8,own,blend,0.98896,1.43261
+Rotterdam,9,combined,L1,1.03239,0.96647
+Rotterdam,9,combined,ElasticNet,1.03235,0.96709
+Rotterdam,9,combined,Ridge,1.03233,0.96728
+Rotterdam,9,combined,ExtraTrees,1.07090,1.03321
+Rotterdam,9,combined,XGBoost,1.05301,0.96679
+Rotterdam,9,combined,CatBoost,1.03612,0.98464
+Rotterdam,9,combined,LightGBM,1.06905,0.97443
+Rotterdam,9,combined,SVM,1.07197,0.94087
+Rotterdam,9,combined,NeuralNet,1.04246,1.06276
+Rotterdam,9,combined,TabICL,1.06881,0.89973
+Rotterdam,9,combined,Cox,0.96435,1.00845
+Rotterdam,9,combined,Forest,1.11617,1.35826
+Rotterdam,9,combined,blend,1.04798,1.06168
+Rotterdam,9,others only,L1,1.04773,1.00010
+Rotterdam,9,others only,ElasticNet,1.04766,1.00063
+Rotterdam,9,others only,Ridge,1.04764,1.00080
+Rotterdam,9,others only,ExtraTrees,1.04846,1.16227
+Rotterdam,9,others only,XGBoost,1.07556,1.01858
+Rotterdam,9,others only,CatBoost,1.10518,1.30893
+Rotterdam,9,others only,LightGBM,1.08707,1.00457
+Rotterdam,9,others only,SVM,1.11552,1.03917
+Rotterdam,9,others only,NeuralNet,1.05572,1.10977
+Rotterdam,9,others only,TabICL,1.08624,0.96021
+Rotterdam,9,others only,Cox,1.03083,1.06785
+Rotterdam,9,others only,Forest,1.12805,1.48406
+Rotterdam,9,others only,blend,1.07214,1.15641
+Rotterdam,9,own,L1,0.85546,0.71044
+Rotterdam,9,own,ElasticNet,0.85926,0.69208
+Rotterdam,9,own,Ridge,0.86452,0.77491
+Rotterdam,9,own,ExtraTrees,0.88136,0.82068
+Rotterdam,9,own,XGBoost,0.88988,0.43749
+Rotterdam,9,own,CatBoost,0.87638,0.66057
+Rotterdam,9,own,LightGBM,0.90273,0.36332
+Rotterdam,9,own,SVM,0.80551,0.52577
+Rotterdam,9,own,NeuralNet,0.91076,0.51472
+Rotterdam,9,own,TabICL,0.88102,0.51220
+Rotterdam,9,own,Cox,0.87677,0.41389
+Rotterdam,9,own,Forest,0.89254,0.98349
+Rotterdam,9,own,blend,0.87387,0.71333

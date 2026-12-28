@@ -1,8 +1,8 @@
 # Changelog
 
-## Repository, after 0.2.1 (2026-12-28)
+## Repository, first public version (2026-12-28)
 
-New study 7 (study 6 of the paper): analyses after a review of the paper. The README and the validation page now give two limits of the gain from other cohorts. The folder `kaggle` was removed. The package did not change.
+New study 7 (study 6 of the paper): analyses after a review of the paper, and calibration and decision curves. The README and the validation page now give two limits of the gain from other cohorts. The folder `kaggle` was removed. The package did not change.
 
 ## 0.2.1 (2026-12-28)
 
