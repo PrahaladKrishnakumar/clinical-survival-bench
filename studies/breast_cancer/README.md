@@ -41,7 +41,7 @@ python study6_more_factors.py genes GSE19615   # option 5 again without one coho
 python study6_more_factors.py stability    # option 5 with other random divisions
 ```
 
-Study 7 needs the files of study 6 (the data of `clinical` and `genes`) and the tables of study 4:
+Study 7 needs the files and the stored models of study 6 (`clinical` and `genes`) and the tables of study 4:
 
 ```bash
 cd study7
@@ -50,8 +50,10 @@ python modern.py 300             # SCAN-B
 python genes_stable.py 300       # stable gene method
 python uncertainty.py            # studies 2 to 4 with the chance in the training
 python why_scanb.py              # exploratory: why did other cohorts not help in SCAN-B?
-python summary_studies.py && python summary_new.py && python holm.py   # the tables, in this order
+python full_boot.py 0 101 fast && python full_boot.py 0 9 tabicl   # studies 2, 5 and 6: all models trained again in 100 repeats, slow
+python summary_studies.py && python summary_new.py && python summary_full_boot.py && python holm.py   # the tables, in this order
 python final_checks.py           # not planned: checks made after all results were known
+python measurement_checks.py     # exploratory: do different measurements explain the gain?
 # exploratory, also after all results were known: calibration and decision curves
 python clinical_value.py study3 && python clinical_value.py boot3 400
 python clinical_value.py scanb 250 && python clinical_value.py small 100

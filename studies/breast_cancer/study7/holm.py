@@ -75,7 +75,11 @@ nw = pd.read_csv(T + "new_tests.csv")
 gw = nw[(nw.test == "genes") & (nw.what == "removed: none") & nw["where"].str.startswith("Mean")].iloc[
     0
 ]  # p with the chance in the training (stable method, all cohorts)
-s1 = min(max(p if d > 0 else 1 for t_, m, d, p in b1p if t_ == T_) for T_ in DS)
+fbt = pd.read_csv(T + "full_boot.csv").set_index(
+    ["score", "what", "own", "models", "test"]
+)  # wide intervals of full_boot.py
+b1w = [(t_, m, d, fbt.loc[("C", "only " + m, 0, "mean", t_), "p"]) for t_, m, d, p in b1p]
+s1 = min(max(p if d > 0 else 1 for t_, m, d, p in b1w if t_ == T_) for T_ in DS)
 s1 = min(1, 3 * s1)  # three experiments
 F += [
     (
@@ -100,7 +104,7 @@ F += [
         "Main tests",
         "Study 4, Brier score, 100 own patients",
         r4.difference,
-        pv(r4.difference, r4.low, r4.high),
+        fbt.loc[("Brier", "shift", 100, "mean", "Mean"), "p"],
     ),
 ]
 F += [("Main tests", f"Study 5, option {i + 1}", r["diff"], r["p"]) for i, r in enumerate(opt)] + [

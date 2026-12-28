@@ -18,6 +18,6 @@ one Holm correction,"Study 5, option 3",,,,0.027499,0.192491
 one Holm correction,small,,,,0.034149,0.204894
 one Holm correction,"Study 5, option 1",,,,0.081436,0.407182
 one Holm correction,level,,,,0.098152,0.407182
-one Holm correction,Study 1: better than both single cohorts (smallest of the three experiments),,,,0.193870,0.581610
-one Holm correction,"Study 4, Brier score, 100 own patients",,,,0.313095,0.626190
-one Holm correction,modern,,,,0.730772,0.730772
+one Holm correction,"Study 4, Brier score, 100 own patients",,,,0.425506,1.000000
+one Holm correction,modern,,,,0.730772,1.000000
+one Holm correction,Study 1: better than both single cohorts (smallest of the three experiments),,,,1.000000,1.000000

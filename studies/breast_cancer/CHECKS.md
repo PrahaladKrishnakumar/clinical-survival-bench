@@ -17,6 +17,8 @@ The study scripts were cleaned for this repository. Then they were run again, an
 | 6, GEO data | The seven Affymetrix and Illumina cohorts, built again from the GEO files | The same patients and gene values |
 | 7, all estimates | All steps, from the source files and the stored predictions of study 4 | All tables agree except the values from the bootstrap repeats of the four main tests (see below). One C-index of 5,070 differs by 0.000006 |
 | 7, uncertainty of the training (studies 2 to 4) | The full bootstrap, 400 repeats | The table agrees |
+| 7, wide intervals (`full_boot`) | Repeats 0 to 2 of 101, all models except TabICL trained again. All standard errors, from the published repeats | The repeats and the table agree |
+| 7, `measurement_checks` | All steps. The intervals of the small cohorts used only a few repeats | All estimates agree |
 | 7, calibration and decision curves | The part with the 12 models and ten splits | All tables agree (rounding only) |
 
 Not checked again:

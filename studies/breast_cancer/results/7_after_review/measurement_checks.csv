@@ -1,0 +1,12 @@
+what,version,diff,lo,hi
+"Study 3, 100 own patients, Cox",with grade,0.050409,0.027185,0.073632
+"Study 3, 100 own patients, Cox",without grade,0.045989,0.023392,0.068586
+"Study 3, 100 own patients, Cox",change,-0.004420,-0.013617,0.004778
+Rotterdam,with grade,0.043428,0.014929,0.071926
+Rotterdam,without grade,0.039280,0.010958,0.067602
+GBSG2,with grade,0.044677,-0.000654,0.090008
+GBSG2,without grade,0.042428,-0.000747,0.085602
+METABRIC,with grade,0.063122,0.017380,0.108863
+METABRIC,without grade,0.056259,0.009132,0.103386
+Small cohorts,all seven,0.057824,0.004321,0.111327
+Small cohorts,without the two cohorts with distant relapse only,0.051539,-0.001746,0.104825

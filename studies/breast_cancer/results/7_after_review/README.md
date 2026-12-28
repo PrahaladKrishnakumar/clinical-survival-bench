@@ -24,6 +24,8 @@ Over all 13 main tests of the paper, the corrected p of test 1 is 0.20 and of te
 | `why_scanb_draws.csv`, `death_hazard_ratios.csv` | Exploratory: the same design with death in the older cohorts, and the effect of each factor |
 | `training_uncertainty.csv`, `learning_curve_each_split.csv.gz`, `draws_of_100_own_patients.csv` | Studies 1 to 3 of the paper, with the chance in the training patients |
 | `options_ten_splits.csv` | Study 5 of the paper, options 1 to 4, over the ten splits |
+| `full_boot.csv`, `full_boot_repeats.csv.gz` | Wide intervals for studies 1, 4 and 5 of the paper (benchmark, risk level, and options 1 to 3 in a new cohort): all patients drawn again and all models trained again. Made after the results were known |
+| `measurement_checks.csv` | **Exploratory.** Do different measurements explain the gain? Without tumor grade, and without the two cohorts that recorded only distant relapse |
 | `final_checks.csv`, `models_at_100.csv` | **Not planned: made after all results were known.** The small cohorts with one cohort removed each time, an interval from the three cohorts only, one correction for all 13 main tests, and the C-index of each model with 100 own patients |
 | `clinical_value.csv`, `calibration_curve.csv`, `calibration_each_split.csv`, `decision_curve.csv`, `decision_each_split.csv.gz` | **Exploratory: made after all other results were known.** Calibration and decision curves (net benefit) with 100 own patients |
 | `holm.csv` | Correction for many tests, all studies |
