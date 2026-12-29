@@ -166,6 +166,12 @@ pytest
 ruff check . && ruff format --check .
 ```
 
+## Paper and citation
+
+Krishnakumar P. When do data from other cohorts improve breast cancer prediction? A benchmark of local, external and combined training data. Zenodo, 2026. [doi:10.5281/zenodo.25740668](https://doi.org/10.5281/zenodo.25740668)
+
+This paper is a preprint. It is not peer reviewed. Its code and results are in [studies/breast_cancer](studies/breast_cancer). If you use the package or the results, please cite the paper.
+
 ## License and data
 
 The code and the text have the [MIT license](LICENSE). This repository contains no patient-level data. The data sources have their own terms: see [DATA.md](studies/breast_cancer/DATA.md).

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it. The reference of the paper will be added after its publication."
+message: "If you use this software, please cite the paper below."
 title: "Clinical-Survival-Bench (CliSuB): benchmark of survival models across patient cohorts"
 type: software
 version: 0.2.1
@@ -9,3 +9,16 @@ authors:
   - family-names: Krishnakumar
     given-names: Prahalad
     orcid: "https://orcid.org/0009-0003-1769-5902"
+preferred-citation:
+  type: article
+  title: "When do data from other cohorts improve breast cancer prediction? A benchmark of local, external and combined training data"
+  authors:
+    - family-names: Krishnakumar
+      given-names: Prahalad
+      orcid: "https://orcid.org/0009-0003-1769-5902"
+  doi: 10.5281/zenodo.25740668
+  url: "https://doi.org/10.5281/zenodo.25740668"
+  year: 2026
+  month: 12
+  journal: "Zenodo"
+  notes: "Preprint, not peer reviewed"
