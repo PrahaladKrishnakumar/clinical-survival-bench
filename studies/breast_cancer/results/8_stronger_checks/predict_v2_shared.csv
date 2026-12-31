@@ -1,0 +1,5 @@
+where,what,points,external,predict_shared,diff,lo,hi
+small,predict - points,0.665152,0.693827,0.667097,0.001945,-0.026823,0.030714
+small,external - predict,0.665152,0.693827,0.667097,0.026730,0.006067,0.047394
+SCAN-B,predict - points,0.633649,0.724913,0.774782,0.141133,0.106111,0.176156
+SCAN-B,external - predict,0.633649,0.724913,0.774782,-0.049869,-0.066075,-0.033663

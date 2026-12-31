@@ -22,8 +22,15 @@ The study scripts were cleaned for this repository. Then they were run again, an
 | 7, trastuzumab (`her2`) | The 20 repeats with the original patients and 12 of the 250 bootstrap repeats, from new downloads of the GEO files | All scores agree |
 | 7, overlap of the patients (`pca`) | All steps, and the two figures drawn again | All five tables agree |
 | 7, calibration and decision curves | The part with the 12 models and ten splits | All tables agree (rounding only) |
+| 8, each split of the scores and simulations | Every script, with new code files and one or more splits for each mode | All matched rows are equal (largest difference 0 at six decimals) |
+| 8, `choose` and `robust` | All splits | All values are equal |
+| 8, summaries and intervals | From the stored bootstrap repeats of the first run. The first repeats were also calculated again | All tables are equal |
+
+Study 8 was checked on 2026-12-31.
 
 Not checked again:
+
+- Study 8: most of the splits, repeats and simulations. The check used only the first ones.
 
 - Study 7, the intervals and p values of the four main tests, and of the calibration and decision curves for the Cox model. They need 100 to 400 bootstrap repeats, and the check used only a few. The published values are from the first run of the same calculations.
 - The download of the 4,062 METABRIC genes and of the SCAN-B expression file. The check used the stored gene tables of the published study.

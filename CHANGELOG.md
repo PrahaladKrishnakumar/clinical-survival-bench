@@ -1,5 +1,9 @@
 # Changelog
 
+## Repository, study 8 (2026-12-31)
+
+New exploratory study 8, made after all other results were known: the published model PREDICT version 2, a points score, an update of the external model, tests of the framework, the breaking points of each method, and corrections by model fitting. More exact intervals for study 7: in SCAN-B with 400 or more own patients, equal mixing with older cohorts was worse than own data. The README now gives four limits. The package did not change.
+
 ## Repository, first public version (2026-12-28)
 
 New study 7 (study 6 of the paper): analyses after a review of the paper, and calibration and decision curves. The README and the validation page now give two limits of the gain from other cohorts. The folder `kaggle` was removed. The package did not change.

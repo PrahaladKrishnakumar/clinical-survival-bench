@@ -3,7 +3,7 @@
 CliSuB has two parts:
 
 1. **A Python package** (`clinical_survival_bench`) to benchmark survival models on two or more patient cohorts.
-2. **The code and the results** of seven studies on three public breast cancer cohorts (METABRIC, GBSG2, Rotterdam; 5,471 patients) and additional gene cohorts: [studies/breast_cancer](studies/breast_cancer).
+2. **The code and the results** of eight studies on three public breast cancer cohorts (METABRIC, GBSG2, Rotterdam; 5,471 patients) and additional gene cohorts: [studies/breast_cancer](studies/breast_cancer).
 
 The package answers questions of this type:
 
@@ -14,10 +14,12 @@ The package answers questions of this type:
 
 The breast cancer studies are the first use. The package works with any table that has a cohort, a time and an event column. It was tested on eight other public datasets (19,434 patients): [docs/validation.md](docs/validation.md).
 
-**Do other cohorts help?** In the breast cancer studies they helped most with few own patients: +0.046 in the C-index with 100 own patients (95% interval 0.038 to 0.054). Two limits of the gain with few own patients (study 7, [results](studies/breast_cancer/results/7_after_review)):
+**Do other cohorts help?** In the breast cancer studies they helped most with few own patients: +0.046 in the C-index with 100 own patients (95% interval 0.038 to 0.054 for the chance in the test patients, 0.030 to 0.061 with the chance in the training). Four limits (study 7, [results](studies/breast_cancer/results/7_after_review), and the exploratory study 8, [results](studies/breast_cancer/results/8_stronger_checks)):
 
 - **In a cohort with modern treatment, other cohorts did not help.** SCAN-B, death within 5 years, 100 own patients: -0.016 in the C-index (95% interval -0.108 to 0.076). A possible reason, found after the result: age had a much larger effect on death in SCAN-B than in the older cohorts.
 - **In seven real small cohorts, the gain was +0.058 (0.004 to 0.111).** This is not significant after the correction for four tests (p = 0.10) or for all 13 main tests (p = 0.20).
+- **With more own patients, equal mixing can do damage.** In SCAN-B with 400 own patients, combined data was worse than own data: -0.036 (-0.065 to -0.007). An update of the external model did not have this problem.
+- **A published model can be sufficient.** PREDICT version 2, without any training, had a C-index of 0.690 in the three older cohorts (own data 0.659, other cohorts 0.697) and 0.786 in SCAN-B (0.743 and 0.724). Test a published model first.
 
 ## Install
 
@@ -170,7 +172,7 @@ ruff check . && ruff format --check .
 
 Krishnakumar P. When do data from other cohorts improve breast cancer prediction? A benchmark of local, external and combined training data. Zenodo, 2026. [doi:10.5281/zenodo.25740668](https://doi.org/10.5281/zenodo.25740668)
 
-This paper is a preprint. It is not peer reviewed. Its code and results are in [studies/breast_cancer](studies/breast_cancer). If you use the package or the results, please cite the paper.
+This paper is a preprint. It is not peer reviewed. Version 1 does not contain study 8. Its code and results are in [studies/breast_cancer](studies/breast_cancer). If you use the package or the results, please cite the paper.
 
 ## License and data
 

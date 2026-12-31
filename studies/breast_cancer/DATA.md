@@ -10,6 +10,7 @@ This repository contains **no patient-level data**. The scripts download the dat
 | Hallmark gene sets (`gene_lists/hallmark.json`) | MSigDB v2024.1 | [CC BY 4.0](https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp). Credit: MSigDB, Broad Institute, MIT and Regents of the University of California. Change: gene symbols were changed to Entrez numbers |
 | `gene_lists/o16.json` | The 16 cancer genes of the 21-gene recurrence score, as Entrez numbers | A list of names |
 | `gene_lists/want.json` | Made by `gene_lists/build_gene_lists.py` from the two lists above and the GPL96 annotation file of GEO | |
+| PREDICT version 2 (`study8/predict_v2.py`) | Published formula: Candido dos Reis et al. 2017, [doi:10.1186/s13058-017-0852-3](https://doi.org/10.1186/s13058-017-0852-3). The coefficients were compared with the R package `nhs.predict` 1.4.0 (CRAN, license GPL-2) | The formula was written again in Python. No file of the package is in this repository |
 
 The MIT license of this repository is for the code and the text. It is not for the data of these sources.
 
